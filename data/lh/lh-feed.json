@@ -2,33 +2,33 @@
   "baselineStart": "2026-08-16",
   "categories": {
     "commercial": {
-      "checkedAt": "2026-12-01T14:04:24+09:00",
+      "checkedAt": "2026-12-02T08:44:42+09:00",
       "checkedPages": 2,
       "complete": true,
       "dateWindowVerified": true,
       "error": null,
       "parsedCount": 152,
-      "requestedEnd": "2026-12-01",
+      "requestedEnd": "2026-12-02",
       "requestedStart": "2026-08-16",
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1069",
       "totalCount": 152,
       "totalPages": 2
     },
     "land": {
-      "checkedAt": "2026-12-01T14:04:24+09:00",
+      "checkedAt": "2026-12-02T08:44:42+09:00",
       "checkedPages": 4,
       "complete": true,
       "dateWindowVerified": true,
       "error": null,
-      "parsedCount": 322,
-      "requestedEnd": "2026-12-01",
+      "parsedCount": 323,
+      "requestedEnd": "2026-12-02",
       "requestedStart": "2026-08-16",
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1062",
-      "totalCount": 322,
+      "totalCount": 323,
       "totalPages": 4
     },
     "presale": {
-      "checkedAt": "2026-12-01T14:04:24+09:00",
+      "checkedAt": "2026-12-02T08:44:42+09:00",
       "checkedPages": 0,
       "complete": true,
       "error": null,
@@ -38,26 +38,26 @@
       "totalPages": 0
     },
     "rental": {
-      "checkedAt": "2026-12-01T14:04:24+09:00",
+      "checkedAt": "2026-12-02T08:44:42+09:00",
       "checkedPages": 5,
       "complete": true,
       "dateWindowVerified": true,
       "error": null,
       "parsedCount": 469,
-      "requestedEnd": "2026-12-01",
+      "requestedEnd": "2026-12-02",
       "requestedStart": "2026-08-16",
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
       "totalCount": 469,
       "totalPages": 5
     },
     "sale": {
-      "checkedAt": "2026-12-01T14:04:24+09:00",
+      "checkedAt": "2026-12-02T08:44:42+09:00",
       "checkedPages": 1,
       "complete": true,
       "dateWindowVerified": true,
       "error": null,
       "parsedCount": 49,
-      "requestedEnd": "2026-12-01",
+      "requestedEnd": "2026-12-02",
       "requestedStart": "2026-08-16",
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1027",
       "totalCount": 49,
@@ -170,9 +170,9 @@
       "checkedPages": 17,
       "complete": true,
       "currentPage": 1,
-      "parsedCount": 1673,
+      "parsedCount": 1683,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/list.do?slBbsKdCd=03&mi=1079",
-      "totalCount": 1673,
+      "totalCount": 1683,
       "totalPages": 17
     },
     "supplyCommercial": {
@@ -216,5 +216,5 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-01T14:04:47+09:00"
+  "syncedAt": "2026-12-02T08:45:06+09:00"
 }
