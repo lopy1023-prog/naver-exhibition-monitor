@@ -43,6 +43,21 @@ class SupplementalParserTests(unittest.TestCase):
         with self.assertRaises(ParseError):
             extra.parse_calendar_month(html.replace('id="20261031"', 'id="other"'), 2026, 10)
 
+    def test_calendar_accepts_next_year_grid_before_year_selector_updates(self):
+        cells = ''.join(f'<td id="202701{day:02}"></td>' for day in range(1, 32))
+        html = ('<form id="calForm"><input name="selectMonth" value="01">'
+                '<select name="selectYear"><option value="2026">2026</option></select>'
+                f'<table><tbody>{cells}</tbody></table></form>')
+
+        self.assertEqual(extra.parse_calendar_month(html, 2027, 1),
+                         {f'202701{day:02}': 0 for day in range(1, 32)})
+        for invalid in (html.replace('202701', '202601'),
+                        html.replace('id="20270131"', 'id="other"'),
+                        html.replace('value="01"', 'value="02"'),
+                        html.replace('value="2026"', 'value="2026" selected')):
+            with self.subTest(invalid=invalid[:160]), self.assertRaises(ParseError):
+                extra.parse_calendar_month(invalid, 2027, 1)
+
     def test_calendar_same_notice_different_days_is_one_canonical_post(self):
         row = {'panId': 'p1', 'panNm': '수원 국민임대 예비입주자 모집', 'ccrCnntSysDsCd': '03',
                'uppAisTpCd': '06', 'aisTpCd': '07', 'aisTpCdNm': '국민임대', 'mi': '1026',
