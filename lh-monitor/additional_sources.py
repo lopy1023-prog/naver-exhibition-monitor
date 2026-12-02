@@ -75,9 +75,17 @@ def parse_calendar_month(html, year, month):
     form = soup.select_one("#calForm")
     if not form:
         raise ParseError("청약캘린더 조회 양식 누락")
-    y = form.select_one('[name="selectYear"] option[selected]')
-    m = form.select_one('[name="selectMonth"]')
-    if not y or int(y.get("value") or y.get_text()) != year or not m or int(m.get("value", 0)) != month:
+    selected_year = form.select_one('[name="selectYear"] option[selected]')
+    selected_month = form.select_one('[name="selectMonth"]')
+    if selected_year:
+        year_matches = int(selected_year.get("value") or selected_year.get_text()) == year
+    else:
+        # LH can return next year's grid before adding that year to the menu.
+        # In that case, the date cells below still have to match every requested day.
+        offered_years = [int(option.get("value") or option.get_text())
+                         for option in form.select('[name="selectYear"] option')]
+        year_matches = bool(offered_years) and year == max(offered_years) + 1
+    if not year_matches or not selected_month or int(selected_month.get("value", 0)) != month:
         raise ParseError("요청한 캘린더 월과 응답 월이 다름")
     result = {}
     for day in range(1, calendar.monthrange(year, month)[1] + 1):
