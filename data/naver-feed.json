@@ -4,14 +4,38 @@
   "sourceUrl": "https://rss.blog.naver.com/naver_seller.xml",
   "sourceStatus": "ok",
   "sourceUsed": "rss",
-  "sourceLastCheckedAt": "2026-12-03T11:26:10.012Z",
-  "sourceLastSuccessAt": "2026-12-03T11:26:10.012Z",
-  "latestLogNo": "224502976622",
+  "sourceLastCheckedAt": "2026-12-04T07:50:27.957Z",
+  "sourceLastSuccessAt": "2026-12-04T07:50:27.957Z",
+  "latestLogNo": "224503906317",
   "postCount": 50,
-  "syncedAt": "2026-12-03T11:26:10.012Z",
+  "syncedAt": "2026-12-04T07:50:27.957Z",
   "posts": [
     {
       "position": 1,
+      "title": "[네이버펫][제안] 27년 1월 슈퍼적립 | 행사일정 1/1~1/31 | 제안마감 12/13(일)",
+      "logNo": "224503906317",
+      "url": "https://blog.naver.com/naver_seller/224503906317",
+      "publishedAt": "2026-12-04T04:36:23.000Z",
+      "detectedAt": "2026-12-04T07:50:27.957Z"
+    },
+    {
+      "position": 2,
+      "title": "[슈퍼적립][제안] 27년 1월 슈퍼적립 | 행사일정 1/1~1/31 | 제안마감 12/13(일)",
+      "logNo": "224503705579",
+      "url": "https://blog.naver.com/naver_seller/224503705579",
+      "publishedAt": "2026-12-04T01:59:01.000Z",
+      "detectedAt": "2026-12-04T07:50:27.957Z"
+    },
+    {
+      "position": 3,
+      "title": "[제안] 27년 설날+세일 | 행사일정 1/11~2/3 | 제안마감 12/14(월)14:00",
+      "logNo": "224503635578",
+      "url": "https://blog.naver.com/naver_seller/224503635578",
+      "publishedAt": "2026-12-04T01:04:47.000Z",
+      "detectedAt": "2026-12-04T07:50:27.957Z"
+    },
+    {
+      "position": 4,
       "title": "[전체][제안] 27년 설날+세일 | 행사일정 1/11~2/3 | 제안마감 12/14(월)14:00",
       "logNo": "224502976622",
       "url": "https://blog.naver.com/naver_seller/224502976622",
@@ -19,7 +43,7 @@
       "detectedAt": "2026-12-03T11:26:10.012Z"
     },
     {
-      "position": 2,
+      "position": 5,
       "title": "[리빙][제안] 리빙 목요 라이브ㅣ행사일정 12/17ㅣ제안마감 12/9(수)",
       "logNo": "224502910360",
       "url": "https://blog.naver.com/naver_seller/224502910360",
@@ -27,7 +51,7 @@
       "detectedAt": "2026-12-03T11:26:10.012Z"
     },
     {
-      "position": 3,
+      "position": 6,
       "title": "[쇼핑라이브][제안] 주말 재방 기획전 참여 안내, 주말 재방송 신청 방법 변경 안내 및 자주 묻는 질문 | 행사일정 12/05~12/06 | 제안마감 12/04 16:00",
       "logNo": "224502453536",
       "url": "https://blog.naver.com/naver_seller/224502453536",
@@ -35,7 +59,7 @@
       "detectedAt": "2026-12-03T11:26:10.012Z"
     },
     {
-      "position": 4,
+      "position": 7,
       "title": "N그로스 광고 패키지 안내 (12/14 월요일 10시 오픈)",
       "logNo": "224502296362",
       "url": "https://blog.naver.com/naver_seller/224502296362",
@@ -43,7 +67,7 @@
       "detectedAt": "2026-12-03T11:26:10.012Z"
     },
     {
-      "position": 5,
+      "position": 8,
       "title": "[N배송][제안] 주말배송 | 행사일정 12/11~12/13 | 제안마감 12/09(수) 낮 12시",
       "logNo": "224502287702",
       "url": "https://blog.naver.com/naver_seller/224502287702",
@@ -51,7 +75,7 @@
       "detectedAt": "2026-12-03T11:26:10.012Z"
     },
     {
-      "position": 6,
+      "position": 9,
       "title": "[오늘끝딜][제안] 오늘끝딜 | 행사일정 12/14~12/20 | 제안마감 12/7(월) 낮 12시",
       "logNo": "224500872630",
       "url": "https://blog.naver.com/naver_seller/224500872630",
@@ -59,7 +83,7 @@
       "detectedAt": "2026-12-03T11:26:10.012Z"
     },
     {
-      "position": 7,
+      "position": 10,
       "title": "[하이엔드][제안] 브랜드콘텐츠카드 기획전(월단위 행사 취합) | 행사일정 01/04~01/31 | 제안마감 12/9(수)",
       "logNo": "224501026557",
       "url": "https://blog.naver.com/naver_seller/224501026557",
@@ -67,7 +91,7 @@
       "detectedAt": "2026-12-02T08:54:19.455Z"
     },
     {
-      "position": 8,
+      "position": 11,
       "title": "[하이엔드][제안] 홈배너 기획전 | 행사일정 01/04~01/31 | 제안마감 12/9(수)",
       "logNo": "224501025028",
       "url": "https://blog.naver.com/naver_seller/224501025028",
@@ -75,7 +99,7 @@
       "detectedAt": "2026-12-02T08:54:19.455Z"
     },
     {
-      "position": 9,
+      "position": 12,
       "title": "[브랜드 커넥트] 27년 1월 설 세일 '인플 PICK 패키지' 신청 (~12월 14일 접수 마감)",
       "logNo": "224500057756",
       "url": "https://blog.naver.com/naver_seller/224500057756",
@@ -83,7 +107,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 10,
+      "position": 13,
       "title": "[하이엔드][선정] 브랜드콘텐츠 카드 | 행사일정 12/14~12/20 | 세팅마감 12/04(금)",
       "logNo": "224499893775",
       "url": "https://blog.naver.com/naver_seller/224499893775",
@@ -91,7 +115,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 11,
+      "position": 14,
       "title": "[하이엔드][선정] 홈배너 기획전 | 행사일정 12/14~12/20 | 세팅마감 12/04(금)",
       "logNo": "224499892454",
       "url": "https://blog.naver.com/naver_seller/224499892454",
@@ -99,7 +123,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 12,
+      "position": 15,
       "title": "[스포츠/레저][제안] 레저 연말 결산 프로모션| 행사일정 12/21~12/31 | 제안마감 12/08(화)13:00",
       "logNo": "224499844088",
       "url": "https://blog.naver.com/naver_seller/224499844088",
@@ -107,7 +131,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 13,
+      "position": 16,
       "title": "[스포츠/레저][제안] 1월 핫트랜드 | 행사일정 1/1~1/31 | 제안마감 12/10(목)",
       "logNo": "224499779712",
       "url": "https://blog.naver.com/naver_seller/224499779712",
@@ -115,7 +139,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 14,
+      "position": 17,
       "title": "[가구][선정] 가구 위클리 페스타 | 행사일정 12/14~12/20 | 세팅마감 12/10(목)",
       "logNo": "224499719534",
       "url": "https://blog.naver.com/naver_seller/224499719534",
@@ -123,7 +147,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 15,
+      "position": 18,
       "title": "[N배송][제안] 번쩍 위크 X N배송프리미엄아울렛 | 행사일정 12/21~12/27 | 제안마감 12/07(월) 18시",
       "logNo": "224499670617",
       "url": "https://blog.naver.com/naver_seller/224499670617",
@@ -131,7 +155,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 16,
+      "position": 19,
       "title": "[네이버펫][제안] 대형라이브 | 행사일정 1/1~1/31 중 하루 | 제안마감 12/14 (월) 23:59",
       "logNo": "224499460093",
       "url": "https://blog.naver.com/naver_seller/224499460093",
@@ -139,7 +163,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 17,
+      "position": 20,
       "title": "[디지털/가전][선정] 쇼핑판(쇼핑투데이-테크/취미) 테마기획전ㅣ행사일정 1/4~1/10ㅣ세팅마감 1/3(일)",
       "logNo": "224499409388",
       "url": "https://blog.naver.com/naver_seller/224499409388",
@@ -147,7 +171,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 18,
+      "position": 21,
       "title": "[디지털/가전][제안] 쇼핑판(쇼핑투데이-테크/취미) 테마 기획전ㅣ행사일정 1/11~1/17ㅣ제안마감 12/7(월)",
       "logNo": "224499406476",
       "url": "https://blog.naver.com/naver_seller/224499406476",
@@ -155,7 +179,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 19,
+      "position": 22,
       "title": "[스토어그로스 x 성장 마일리지] 우수 수료자 인터뷰_바른보부상",
       "logNo": "224497838627",
       "url": "https://blog.naver.com/naver_seller/224497838627",
@@ -163,7 +187,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 20,
+      "position": 23,
       "title": "[스토어그로스 x 성장 마일리지] 우수 수료자 인터뷰_윤슬세라믹",
       "logNo": "224497836015",
       "url": "https://blog.naver.com/naver_seller/224497836015",
@@ -171,7 +195,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 21,
+      "position": 24,
       "title": "[스토어그로스 x 성장 마일리지] 우수 수료자 인터뷰_혜윰몰",
       "logNo": "224497833871",
       "url": "https://blog.naver.com/naver_seller/224497833871",
@@ -179,7 +203,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 22,
+      "position": 25,
       "title": "[쇼핑라이브][제안] 블루밍데이즈ㅣ1/1~1/31ㅣ제안마감 12/7(월)",
       "logNo": "224488533421",
       "url": "https://blog.naver.com/naver_seller/224488533421",
@@ -187,7 +211,7 @@
       "detectedAt": "2026-12-01T10:47:40.664Z"
     },
     {
-      "position": 23,
+      "position": 26,
       "title": "[오늘끝딜][제안] '베스트 어워즈' | 행사일정 12/14~12/20 | 제안마감 12/3(목) 낮 12시",
       "logNo": "224498464634",
       "url": "https://blog.naver.com/naver_seller/224498464634",
@@ -195,7 +219,7 @@
       "detectedAt": "2026-11-30T08:02:02.979Z"
     },
     {
-      "position": 24,
+      "position": 27,
       "title": "[뷰티][제안] 1월 슈퍼할인 | 행사일정 1/1~1/31 | 제안마감 12/6(일)",
       "logNo": "224498196470",
       "url": "https://blog.naver.com/naver_seller/224498196470",
@@ -203,7 +227,7 @@
       "detectedAt": "2026-11-30T08:02:02.979Z"
     },
     {
-      "position": 25,
+      "position": 28,
       "title": "[패션][제안] 1월 슈퍼할인 | 행사일정 1/1~1/31 | 제안마감 12/6(일)",
       "logNo": "224498192562",
       "url": "https://blog.naver.com/naver_seller/224498192562",
@@ -211,7 +235,7 @@
       "detectedAt": "2026-11-30T08:02:02.979Z"
     },
     {
-      "position": 26,
+      "position": 29,
       "title": "[가구][선정] 브랜드스페셜위크 | 행사일정 12/14~12/20 | 세팅마감 12/10(목)",
       "logNo": "224498141075",
       "url": "https://blog.naver.com/naver_seller/224498141075",
@@ -219,7 +243,7 @@
       "detectedAt": "2026-11-30T08:02:02.979Z"
     },
     {
-      "position": 27,
+      "position": 30,
       "title": "[가구][제안] 브랜드스페셜위크 | 행사일정 12/21~12/27 | 제안마감 12/06(일)",
       "logNo": "224498135727",
       "url": "https://blog.naver.com/naver_seller/224498135727",
@@ -227,7 +251,7 @@
       "detectedAt": "2026-11-30T08:02:02.979Z"
     },
     {
-      "position": 28,
+      "position": 31,
       "title": "[가구][제안] 가구 위클리 페스타 | 행사일정 12/21~12/27 | 제안마감 12/6(일)",
       "logNo": "224498020162",
       "url": "https://blog.naver.com/naver_seller/224498020162",
@@ -235,7 +259,7 @@
       "detectedAt": "2026-11-30T08:02:02.979Z"
     },
     {
-      "position": 29,
+      "position": 32,
       "title": "[스포츠/레저][제안] 12/21주차 단독전 | 행사일정 12/21~12/27 | 제안마감 12/06(일)",
       "logNo": "224497994948",
       "url": "https://blog.naver.com/naver_seller/224497994948",
@@ -243,7 +267,7 @@
       "detectedAt": "2026-11-30T08:02:02.979Z"
     },
     {
-      "position": 30,
+      "position": 33,
       "title": "[스포츠/레저][제안] 12/14주차 숏클립 | 행사일정 12/14~12/20 | 제안마감 12/02(수)",
       "logNo": "224497973019",
       "url": "https://blog.naver.com/naver_seller/224497973019",
@@ -251,7 +275,7 @@
       "detectedAt": "2026-11-30T08:02:02.979Z"
     },
     {
-      "position": 31,
+      "position": 34,
       "title": "[N배송][제안] 새벽배송DAY | 행사일정 12/18~12/20 | 제안마감 12/6(일)",
       "logNo": "224497929132",
       "url": "https://blog.naver.com/naver_seller/224497929132",
@@ -259,7 +283,7 @@
       "detectedAt": "2026-11-30T08:02:02.979Z"
     },
     {
-      "position": 32,
+      "position": 35,
       "title": "[쇼핑라이브][공지] [27년 1월] 네쇼라 셀럽 오리지널 쇼 7종! 함께할 브랜드사를 모집합니다",
       "logNo": "224494631195",
       "url": "https://blog.naver.com/naver_seller/224494631195",
@@ -267,7 +291,7 @@
       "detectedAt": "2026-11-27T08:15:27.720Z"
     },
     {
-      "position": 33,
+      "position": 36,
       "title": "[쇼핑라이브][공지] [27년 1월] 라이브 참여 브랜드사 모집",
       "logNo": "224494630273",
       "url": "https://blog.naver.com/naver_seller/224494630273",
@@ -275,7 +299,7 @@
       "detectedAt": "2026-11-27T08:15:27.720Z"
     },
     {
-      "position": 34,
+      "position": 37,
       "title": "[쇼핑라이브][공지] [27년 1월] 브랜드에 맞는 인플루언서를 직접 PICK! 〈인플PICK〉 참여 브랜드 모집",
       "logNo": "224494629195",
       "url": "https://blog.naver.com/naver_seller/224494629195",
@@ -283,7 +307,7 @@
       "detectedAt": "2026-11-27T08:15:27.720Z"
     },
     {
-      "position": 35,
+      "position": 38,
       "title": "[스포츠/레저][제안] 선물샵 | 행사일정1/01~1/31 | 제안마감 12/02(수) 10:00",
       "logNo": "224493119739",
       "url": "https://blog.naver.com/naver_seller/224493119739",
@@ -291,7 +315,7 @@
       "detectedAt": "2026-11-26T15:03:59.272Z"
     },
     {
-      "position": 36,
+      "position": 39,
       "title": "[쇼핑라이브][제안] 주말 재방 기획전 참여 안내, 주말 재방송 신청 방법 변경 안내 및 자주 묻는 질문 | 행사일정 11/28~11/29 | 제안마감 11/27 16:00",
       "logNo": "224492863938",
       "url": "https://blog.naver.com/naver_seller/224492863938",
@@ -299,7 +323,7 @@
       "detectedAt": "2026-11-26T04:57:59.462Z"
     },
     {
-      "position": 37,
+      "position": 40,
       "title": "[리빙][제안] 리빙 목요 라이브ㅣ행사일정 12/10ㅣ제안마감 12/2(수)",
       "logNo": "224492760202",
       "url": "https://blog.naver.com/naver_seller/224492760202",
@@ -307,7 +331,7 @@
       "detectedAt": "2026-11-26T04:57:59.462Z"
     },
     {
-      "position": 38,
+      "position": 41,
       "title": "[N배송][제안] 주말배송 | 행사일정 12/04~12/06 | 제안마감 12/02(수) 낮 12시",
       "logNo": "224492714766",
       "url": "https://blog.naver.com/naver_seller/224492714766",
@@ -315,7 +339,7 @@
       "detectedAt": "2026-11-26T04:57:59.462Z"
     },
     {
-      "position": 39,
+      "position": 42,
       "title": "[오늘끝딜][제안] 오늘끝딜 | 행사일정 12/7~12/13 | 제안마감 11/30(월) 낮 12시",
       "logNo": "224490202900",
       "url": "https://blog.naver.com/naver_seller/224490202900",
@@ -323,7 +347,7 @@
       "detectedAt": "2026-11-26T04:57:59.462Z"
     },
     {
-      "position": 40,
+      "position": 43,
       "title": "[공지][18편] N배송 FBN 성장사례 (생활용품/위프코리아) “N배송 도입 6개월 만에 매출 200% 이상!”",
       "logNo": "224483057992",
       "url": "https://blog.naver.com/naver_seller/224483057992",
@@ -331,7 +355,7 @@
       "detectedAt": "2026-11-25T02:20:34.861Z"
     },
     {
-      "position": 41,
+      "position": 44,
       "title": "[슈퍼적립][공지] 슈퍼적립 로고 변경 안내 드립니다",
       "logNo": "224490311480",
       "url": "https://blog.naver.com/naver_seller/224490311480",
@@ -339,7 +363,7 @@
       "detectedAt": "2026-11-24T17:34:03.657Z"
     },
     {
-      "position": 42,
+      "position": 45,
       "title": "[가구][선정] 가구 위클리 페스타 | 행사일정 12/7~12/13 | 세팅마감 12/3(목)",
       "logNo": "224489958126",
       "url": "https://blog.naver.com/naver_seller/224489958126",
@@ -347,7 +371,7 @@
       "detectedAt": "2026-11-24T05:57:26.444Z"
     },
     {
-      "position": 43,
+      "position": 46,
       "title": "[하이엔드][선정] 브랜드콘텐츠 카드 | 행사일정 12/07~12/13 | 세팅마감 11/27(금)",
       "logNo": "224489930950",
       "url": "https://blog.naver.com/naver_seller/224489930950",
@@ -355,7 +379,7 @@
       "detectedAt": "2026-11-24T05:57:26.444Z"
     },
     {
-      "position": 44,
+      "position": 47,
       "title": "[하이엔드][선정] 홈배너 기획전 | 행사일정 12/07~12/13 | 세팅마감 11/27(금)",
       "logNo": "224489912581",
       "url": "https://blog.naver.com/naver_seller/224489912581",
@@ -363,7 +387,7 @@
       "detectedAt": "2026-11-24T05:57:26.444Z"
     },
     {
-      "position": 45,
+      "position": 48,
       "title": "[디지털/가전][선정] 쇼핑판(쇼핑투데이-테크/취미) 테마기획전ㅣ행사일정 12/28~1/3ㅣ세팅마감 12/27(일)",
       "logNo": "224489625431",
       "url": "https://blog.naver.com/naver_seller/224489625431",
@@ -371,7 +395,7 @@
       "detectedAt": "2026-11-24T05:57:26.444Z"
     },
     {
-      "position": 46,
+      "position": 49,
       "title": "[디지털/가전][제안] 쇼핑판(쇼핑투데이-테크/취미) 테마 기획전ㅣ행사일정 1/4~1/10ㅣ제안마감 11/30(월)",
       "logNo": "224489621121",
       "url": "https://blog.naver.com/naver_seller/224489621121",
@@ -379,35 +403,11 @@
       "detectedAt": "2026-11-24T05:57:26.444Z"
     },
     {
-      "position": 47,
+      "position": 50,
       "title": "[가구][제안] 가구 위클리 페스타 | 행사일정 12/14~12/20 | 제안마감 11/29(일)",
       "logNo": "224488373160",
       "url": "https://blog.naver.com/naver_seller/224488373160",
       "publishedAt": "2026-11-23T05:22:35.000Z",
-      "detectedAt": "2026-11-23T08:57:00.932Z"
-    },
-    {
-      "position": 48,
-      "title": "[가구][선정] 브랜드스페셜위크 | 행사일정 12/07~12/13 | 세팅마감 12/03(목)",
-      "logNo": "224488178080",
-      "url": "https://blog.naver.com/naver_seller/224488178080",
-      "publishedAt": "2026-11-23T02:56:37.000Z",
-      "detectedAt": "2026-11-23T08:57:00.932Z"
-    },
-    {
-      "position": 49,
-      "title": "[가구][제안] 브랜드스페셜위크 | 행사일정 12/14~12/20 | 제안마감 11/29(일)",
-      "logNo": "224488176579",
-      "url": "https://blog.naver.com/naver_seller/224488176579",
-      "publishedAt": "2026-11-23T02:55:28.000Z",
-      "detectedAt": "2026-11-23T08:57:00.932Z"
-    },
-    {
-      "position": 50,
-      "title": "[푸드][제안] 라이징템 | 행사일정 12/21~12/27 | 제안마감 12/06(일)",
-      "logNo": "224487986372",
-      "url": "https://blog.naver.com/naver_seller/224487986372",
-      "publishedAt": "2026-11-23T00:47:01.000Z",
       "detectedAt": "2026-11-23T08:57:00.932Z"
     }
   ],
