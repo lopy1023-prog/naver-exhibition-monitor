@@ -45317,49 +45317,7 @@
       "type": "임대상가(추첨)"
     }
   ],
-  "alerts": [
-    {
-      "alertId": "lh:8a98d09c707981d9cab629510041949f",
-      "applicationEnd": "2026-12-04",
-      "applicationStart": "2026-12-01",
-      "broadCandidate": true,
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021073&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "detectedAt": "2026-12-05T04:11:49+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "8eda4004cdfe463b718a0fc13d080eba5151de92706223d13d035e812add95c9",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "needsReview": false,
-      "noticeFamily": "판교제2테크노밸리기업성장센터(F2블록)산업시설임대공급입점기업모집공고",
-      "panId": "2015122300021073",
-      "postedAt": "2026-11-13",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "commercial"
-      ],
-      "status": "접수마감",
-      "suwonMatch": "broadCandidate",
-      "title": "판교 제2테크노밸리 기업성장센터(F2블록) 산업시설 임대공급 입점기업 모집공고",
-      "type": "임대상가(추첨)"
-    }
-  ],
+  "alerts": [],
   "broadCandidates": [
     {
       "applicationEnd": "",
@@ -95995,34 +95953,7 @@
       "type": "선착순 계약"
     }
   ],
-  "changed": [
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021109&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021109",
-      "title": "2026년 서울특별시 영구임대주택 예비입주자 모집"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021073&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021073",
-      "title": "판교 제2테크노밸리 기업성장센터(F2블록) 산업시설 임대공급 입점기업 모집공고"
-    }
-  ],
+  "changed": [],
   "collectionVersion": 2,
   "directSuwon": [
     {
@@ -98818,7 +98749,7 @@
   "supplementalSources": {
     "calendar": {
       "calendarRowCount": 647,
-      "checkedAt": "2026-12-05T04:11:49+09:00",
+      "checkedAt": "2026-12-05T10:51:48+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
@@ -98965,7 +98896,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-05T04:11:49+09:00",
+  "syncedAt": "2026-12-05T10:51:48+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
