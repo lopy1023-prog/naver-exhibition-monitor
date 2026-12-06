@@ -98749,7 +98749,7 @@
   "supplementalSources": {
     "calendar": {
       "calendarRowCount": 647,
-      "checkedAt": "2026-12-06T09:37:22+09:00",
+      "checkedAt": "2026-12-06T17:16:31+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
@@ -98896,7 +98896,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-06T09:37:22+09:00",
+  "syncedAt": "2026-12-06T17:16:31+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
