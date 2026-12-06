@@ -98748,14 +98748,14 @@
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
-      "calendarRowCount": 642,
-      "checkedAt": "2026-12-07T02:16:10+09:00",
+      "calendarRowCount": 647,
+      "checkedAt": "2026-12-07T08:27:31+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
-      "parsedCount": 310,
+      "parsedCount": 311,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/sc/list.do?mi=1312",
-      "totalCount": 310,
+      "totalCount": 311,
       "totalPages": 2
     },
     "documents": {
@@ -98896,7 +98896,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-07T02:16:10+09:00",
+  "syncedAt": "2026-12-07T08:27:31+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
