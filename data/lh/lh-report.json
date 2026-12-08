@@ -45899,48 +45899,61 @@
       "suwonMatch": "broadCandidate",
       "title": "위례 A2-7블록 신혼희망타운 행복주택 가정어린이집 운영예정자 모집공고",
       "type": "가정어린이집"
-    }
-  ],
-  "alerts": [
+    },
     {
-      "alertId": "lh:f8c5ba540c5ba0c2f37c4175ffc9fc7f",
-      "applicationEnd": "",
-      "applicationStart": "",
+      "alertId": "lh:3c95877cbf7f4e371cb6347cf21aaa47",
+      "applicationEnd": "2026-12-22",
+      "applicationStart": "2026-12-22",
       "broadCandidate": true,
-      "category": "notice",
+      "calendarSchedules": [
+        {
+          "end": "2026-12-22",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-22"
+        },
+        {
+          "end": "2026-12-22",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-22",
+          "start": "2026-12-22"
+        }
+      ],
+      "category": "land",
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432645&ccrCnntSysDsCd=02&mi=1079",
-      "detectedAt": "2026-12-08T01:11:13+09:00",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008235&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-08T14:05:24+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "7fc3ba41339a707008487199a0dc8a2a3ca3ad4cb2a27fbdb10b3c832344aeef",
+      "eventSignature": "d94bcaeed4299492f27ea2b16d859035239d2d12f80007f59993cae3206db893",
       "kind": "new",
       "kinds": [
         "new"
       ],
       "needsReview": false,
-      "noticeFamily": "성남금토A2블록등희망상가공공지원형추첨결과발표('26.11.18공고분)",
-      "panId": "bbs:02:9102432645",
-      "postedAt": "2026-12-07",
+      "noticeFamily": "성남신촌주차장용지공급공고[2년무이자할부]",
+      "panId": "BN-0008235",
+      "postedAt": "2026-12-08",
       "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기남부지역본부",
+      "region": "경기도",
       "relatedPanId": "",
       "requiresSuwonReview": true,
       "reviewReason": [],
       "roomCount": null,
       "roomCountStatus": "확인 필요",
       "sourceNames": [
-        "notice"
+        "calendar",
+        "land"
       ],
-      "status": "",
+      "status": "공고중",
       "suwonMatch": "broadCandidate",
-      "title": "성남금토 A2블록 등 희망상가 공공지원형 추첨 결과 발표('26.11.18 공고분)",
-      "type": "기타"
+      "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]",
+      "type": "토지"
     },
     {
-      "alertId": "lh:614a2ccdac8917b1f7ce83b17798e0c5",
+      "alertId": "lh:9a6d90bc5de5a33ba5e5406e64aebbac",
       "applicationEnd": "2026-12-10",
       "applicationStart": "2026-12-08",
       "broadCandidate": true,
@@ -45958,25 +45971,25 @@
       "correctionOf": "",
       "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-      "detectedAt": "2026-12-08T01:11:13+09:00",
+      "detectedAt": "2026-12-08T14:05:24+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "0325488921b57db39c308c94d2e2a4b6842f12f2a767f8c29de38374ba6d7a15",
-      "kind": "receptionStart",
+      "eventSignature": "ac8ff9bac238c033f44d7acc7728e8d4441a57c2bcb19af3f538a04ebeed722b",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
       "kinds": [
-        "receptionStarted"
+        "changed",
+        "statusChanged"
       ],
       "needsReview": false,
       "noticeFamily": "의왕월암A-1,A-3블록신혼희망타운행복주택입주자모집공고",
-      "officialStarts": [
-        "2026-12-08"
-      ],
       "panId": "2015122300021137",
       "postedAt": "2026-11-25",
-      "receptionEvidence": "officialStartDate",
       "recruitmentKind": "공고 내용 확인 필요",
       "region": "경기도",
-      "requiresEligibilityReview": true,
       "requiresSuwonReview": true,
       "reviewReason": [],
       "roomCount": null,
@@ -45985,13 +45998,13 @@
         "calendar",
         "rental"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "suwonMatch": "broadCandidate",
       "title": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
       "type": "행복주택"
     },
     {
-      "alertId": "lh:592d2b447482af3e78f83f3e9c877ff2",
+      "alertId": "lh:d1a9ca2115b94fb687e8c2849a521c68",
       "applicationEnd": "2026-12-08",
       "applicationStart": "2026-12-08",
       "broadCandidate": true,
@@ -46004,7 +46017,7 @@
         },
         {
           "end": "2026-12-08",
-          "label": "ê³µê³ ì¤",
+          "label": "ì ìì¤",
           "resultAt": "2026-12-08",
           "start": "2026-12-08"
         }
@@ -46015,25 +46028,134 @@
       "correctionOf": "",
       "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008161&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-08T01:11:13+09:00",
+      "detectedAt": "2026-12-08T14:05:24+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "bfbccf1aee764cd8836ab829308ee914bc50692141b5c47f8658eb49344f7eec",
-      "kind": "receptionStart",
+      "eventSignature": "18e2f2bc9b534b961f01dda411fff65111bf79cc3d0eca578cb25777cb4d9782",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
       "kinds": [
-        "receptionStarted"
+        "changed",
+        "statusChanged"
       ],
       "needsReview": false,
       "noticeFamily": "남양주별내지구도시지원시설용지공급공고[12개월거치,3년무이자및토지리턴제]",
-      "officialStarts": [
-        "2026-12-08"
-      ],
       "panId": "BN-0008161",
       "postedAt": "2026-11-17",
-      "receptionEvidence": "officialStartDate",
       "recruitmentKind": "공고 내용 확인 필요",
       "region": "경기도",
-      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "남양주별내지구 도시지원시설용지 공급공고[12개월거치, 3년 무이자 및 토지리턴제]",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:f3dad18996ee644c73eeb6438e41fd79",
+      "applicationEnd": "2026-10-08",
+      "applicationStart": "2026-10-06",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-10-08",
+          "label": "ì ìë§ê°",
+          "resultAt": "2026-12-08",
+          "start": "2026-10-06"
+        },
+        {
+          "end": "2026-10-08",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-10-06"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020811&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detectedAt": "2026-12-08T14:05:24+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "a48df9698a5ac81f8254d67b4e6c48d9ae90db19c27d736e5f3c94eec6edfb8e",
+      "fields": [
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed"
+      ],
+      "needsReview": false,
+      "noticeFamily": "인천광역시,경기도부천시다자녀매입임대주택예비입주자모집공고",
+      "panId": "2015122300020811",
+      "postedAt": "2026-09-22",
+      "recruitmentKind": "예비입주자",
+      "region": "인천광역시 외",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "접수마감",
+      "suwonMatch": "broadCandidate",
+      "title": "인천광역시, 경기도 부천시 다자녀 매입임대주택 예비입주자 모집 공고",
+      "type": "매입임대"
+    }
+  ],
+  "alerts": [
+    {
+      "alertId": "lh:3c95877cbf7f4e371cb6347cf21aaa47",
+      "applicationEnd": "2026-12-22",
+      "applicationStart": "2026-12-22",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-22",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-22"
+        },
+        {
+          "end": "2026-12-22",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-22",
+          "start": "2026-12-22"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008235&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-08T14:05:24+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "d94bcaeed4299492f27ea2b16d859035239d2d12f80007f59993cae3206db893",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "needsReview": false,
+      "noticeFamily": "성남신촌주차장용지공급공고[2년무이자할부]",
+      "panId": "BN-0008235",
+      "postedAt": "2026-12-08",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "relatedPanId": "",
       "requiresSuwonReview": true,
       "reviewReason": [],
       "roomCount": null,
@@ -46044,20 +46166,20 @@
       ],
       "status": "공고중",
       "suwonMatch": "broadCandidate",
-      "title": "남양주별내지구 도시지원시설용지 공급공고[12개월거치, 3년 무이자 및 토지리턴제]",
+      "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]",
       "type": "토지"
     },
     {
-      "alertId": "lh:7f18a08a30077d5ba319df730f3dd30e",
-      "applicationEnd": "2026-12-08",
+      "alertId": "lh:9a6d90bc5de5a33ba5e5406e64aebbac",
+      "applicationEnd": "2026-12-10",
       "applicationStart": "2026-12-08",
       "broadCandidate": true,
       "calendarSchedules": [
         {
-          "end": "2026-12-08",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-10",
-          "start": ""
+          "end": "2026-12-10",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-08"
         }
       ],
       "category": "rental",
@@ -46065,26 +46187,26 @@
       "correction": false,
       "correctionOf": "",
       "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021058&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026",
-      "detectedAt": "2026-12-08T01:11:13+09:00",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+      "detectedAt": "2026-12-08T14:05:24+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "4b0a5857aa0f950a7cdc92dd541ea936d641da84973a1e8e75bdb518b2994e8e",
-      "kind": "receptionStart",
+      "eventSignature": "ac8ff9bac238c033f44d7acc7728e8d4441a57c2bcb19af3f538a04ebeed722b",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
       "kinds": [
-        "receptionStarted"
+        "changed",
+        "statusChanged"
       ],
       "needsReview": false,
-      "noticeFamily": "위례A2-7블록신혼희망타운행복주택가정어린이집운영예정자모집공고",
-      "officialStarts": [
-        "2026-12-08"
-      ],
-      "panId": "2015122300021058",
-      "postedAt": "2026-11-16",
-      "receptionEvidence": "officialStartDate",
+      "noticeFamily": "의왕월암A-1,A-3블록신혼희망타운행복주택입주자모집공고",
+      "panId": "2015122300021137",
+      "postedAt": "2026-11-25",
       "recruitmentKind": "공고 내용 확인 필요",
       "region": "경기도",
-      "requiresEligibilityReview": true,
       "requiresSuwonReview": true,
       "reviewReason": [],
       "roomCount": null,
@@ -46093,13 +46215,167 @@
         "calendar",
         "rental"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "suwonMatch": "broadCandidate",
-      "title": "위례 A2-7블록 신혼희망타운 행복주택 가정어린이집 운영예정자 모집공고",
-      "type": "가정어린이집"
+      "title": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:d1a9ca2115b94fb687e8c2849a521c68",
+      "applicationEnd": "2026-12-08",
+      "applicationStart": "2026-12-08",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-08",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-08"
+        },
+        {
+          "end": "2026-12-08",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-08",
+          "start": "2026-12-08"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008161&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-08T14:05:24+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "18e2f2bc9b534b961f01dda411fff65111bf79cc3d0eca578cb25777cb4d9782",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "남양주별내지구도시지원시설용지공급공고[12개월거치,3년무이자및토지리턴제]",
+      "panId": "BN-0008161",
+      "postedAt": "2026-11-17",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "남양주별내지구 도시지원시설용지 공급공고[12개월거치, 3년 무이자 및 토지리턴제]",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:f3dad18996ee644c73eeb6438e41fd79",
+      "applicationEnd": "2026-10-08",
+      "applicationStart": "2026-10-06",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-10-08",
+          "label": "ì ìë§ê°",
+          "resultAt": "2026-12-08",
+          "start": "2026-10-06"
+        },
+        {
+          "end": "2026-10-08",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-10-06"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020811&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detectedAt": "2026-12-08T14:05:24+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "a48df9698a5ac81f8254d67b4e6c48d9ae90db19c27d736e5f3c94eec6edfb8e",
+      "fields": [
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed"
+      ],
+      "needsReview": false,
+      "noticeFamily": "인천광역시,경기도부천시다자녀매입임대주택예비입주자모집공고",
+      "panId": "2015122300020811",
+      "postedAt": "2026-09-22",
+      "recruitmentKind": "예비입주자",
+      "region": "인천광역시 외",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "접수마감",
+      "suwonMatch": "broadCandidate",
+      "title": "인천광역시, 경기도 부천시 다자녀 매입임대주택 예비입주자 모집 공고",
+      "type": "매입임대"
     }
   ],
   "broadCandidates": [
+    {
+      "applicationEnd": "2026-12-22",
+      "applicationStart": "2026-12-22",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-22",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-22"
+        },
+        {
+          "end": "2026-12-22",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-22",
+          "start": "2026-12-22"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008235&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "needsReview": false,
+      "noticeFamily": "성남신촌주차장용지공급공고[2년무이자할부]",
+      "panId": "BN-0008235",
+      "postedAt": "2026-12-08",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "공고중",
+      "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]",
+      "type": "토지"
+    },
     {
       "applicationEnd": "",
       "applicationStart": "",
@@ -46108,6 +46384,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432645&ccrCnntSysDsCd=02&mi=1079",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -47574,7 +47851,7 @@
         "calendar",
         "rental"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
       "type": "행복주택"
     },
@@ -48917,7 +49194,7 @@
         },
         {
           "end": "2026-12-08",
-          "label": "ê³µê³ ì¤",
+          "label": "ì ìì¤",
           "resultAt": "2026-12-08",
           "start": "2026-12-08"
         }
@@ -48943,7 +49220,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "남양주별내지구 도시지원시설용지 공급공고[12개월거치, 3년 무이자 및 토지리턴제]",
       "type": "토지"
     },
@@ -96843,17 +97120,18 @@
   ],
   "changed": [
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061225&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021153&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "fields": [
-        "status"
+        "status",
+        "detailTextHash"
       ],
       "kind": "changed",
       "kinds": [
         "changed",
         "statusChanged"
       ],
-      "panId": "0000061225",
-      "title": "[정정공고]익산평화 공공분양주택 추가 입주자모집(5년 무이자할부)"
+      "panId": "2015122300021153",
+      "title": "수서역세권 A1BL 희망상가 입점자 모집공고(공공지원형)"
     },
     {
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021136&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -96868,7 +97146,7 @@
       "title": "충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008204&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
       "fields": [
         "status",
         "detailTextHash"
@@ -96878,37 +97156,11 @@
         "changed",
         "statusChanged"
       ],
-      "panId": "BN-0008204",
-      "title": "울산효문 지원시설용지 등 입찰 공급 공고"
+      "panId": "2015122300021137",
+      "title": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002917&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "LN-0002917",
-      "title": "부산금곡1단지 임대상가 입점자 모집공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061214&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "0000061214",
-      "title": "충북혁신도시 센텀클래스(B3-1BL) 10년공공임대리츠 가정어린이집 운영예정자 모집 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021066&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008202&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "fields": [
         "status",
         "detailTextHash"
@@ -96918,49 +97170,47 @@
         "changed",
         "statusChanged"
       ],
-      "panId": "2015122300021066",
-      "title": "충주시 지역 국민임대주택 예비입주자 모집[2026.11.16]"
+      "panId": "BN-0008202",
+      "title": "장항국가생태산업단지 근린생활시설용지 재공급 공고"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008071&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008161&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "fields": [
-        "detailTextHash",
-        "attachments"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "attachmentChanged"
-      ],
-      "panId": "BN-0008071",
-      "title": "대구연호 자족시설용지(자2-1~2) 일괄공급 재공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061178&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "fields": [
-        "status"
+        "status",
+        "detailTextHash"
       ],
       "kind": "changed",
       "kinds": [
         "changed",
         "statusChanged"
       ],
-      "panId": "0000061178",
-      "title": "[정정공고]익산평화 공공분양주택 추가 입주자모집(5년 무이자할부)"
+      "panId": "BN-0008161",
+      "title": "남양주별내지구 도시지원시설용지 공급공고[12개월거치, 3년 무이자 및 토지리턴제]"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0007934&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020811&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "fields": [
-        "detailTextHash",
-        "attachments"
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed"
+      ],
+      "panId": "2015122300020811",
+      "title": "인천광역시, 경기도 부천시 다자녀 매입임대주택 예비입주자 모집 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/bor_ctrt_psb_dst/4/lfn_getTabChange.do?mi=31381",
+      "fields": [
+        "currentlyListed"
       ],
       "kind": "changed",
       "kinds": [
         "changed",
-        "attachmentChanged"
+        "inventoryUnavailable"
       ],
-      "panId": "BN-0007934",
-      "title": "대구연호 자족시설용지(자2-1~2) 일괄공급 공고"
+      "panId": "first:firstComeRentalCommercial:7b74d3fa945010f6e8402215",
+      "title": "밀양부북 A2"
     }
   ],
   "collectionVersion": 2,
@@ -99753,289 +100003,169 @@
   ],
   "new": [
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102835665&ccrCnntSysDsCd=03&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102835667&ccrCnntSysDsCd=03&mi=1079",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:03:9102835665",
+      "panId": "bbs:03:9102835667",
       "relatedPanId": "",
-      "title": "[신청현황게시] [2026.11.16 공고 ]충주시지역 국민임대주택 예비입주자 모집 신청현황(접수일 : 26.12.07)"
+      "title": "[신청현황게시] 충북혁신클러스터 통합공공임대(일자리연계형 지원주택) 신청현황"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432649&ccrCnntSysDsCd=02&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432651&ccrCnntSysDsCd=02&mi=1079",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:02:9102432649",
+      "panId": "bbs:02:9102432651",
       "relatedPanId": "",
-      "title": "[광주전남북부권]청년매입임대주택 예비입주자 모집(26.09.17공고) 당첨자 발표 연기안내"
+      "title": "대구금호5 국민임대주택 동호지정 당첨자 발표 및 계약일정 안내"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432648&ccrCnntSysDsCd=02&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432627&ccrCnntSysDsCd=02&mi=1079",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:02:9102432648",
+      "panId": "bbs:02:9102432627",
       "relatedPanId": "",
-      "title": "원주무실 A-2블록 공공분양주택 계약가능세대현황 게시('26.12. 7. 기준)"
+      "title": "서울대방 신혼희망타운 브랜드 선정 설문조사 안내"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432647&ccrCnntSysDsCd=02&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002921&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:02:9102432647",
+      "panId": "LN-0002921",
       "relatedPanId": "",
-      "title": "인천계양 A6블록 공공분양주택 선택품목 결정 및 계약체결 안내"
+      "title": "서울우면단지 영구임대상가 입점자 모집공고(7701-104호)(장기미임대)"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432646&ccrCnntSysDsCd=02&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002920&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:02:9102432646",
+      "panId": "LN-0002920",
       "relatedPanId": "",
-      "title": "[인천지역본부] 26-7차 청년 매입임대 예비자 발표일 변경 안내('26.9.17.공고)"
+      "title": "서울우면단지 영구임대상가 입점자 모집공고(7701-103호)"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432645&ccrCnntSysDsCd=02&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008237&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:02:9102432645",
+      "panId": "BN-0008237",
       "relatedPanId": "",
-      "title": "성남금토 A2블록 등 희망상가 공공지원형 추첨 결과 발표('26.11.18 공고분)"
+      "title": "[토지리턴제] 대구연호 업무시설 및 상업시설용지 공급공고"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432644&ccrCnntSysDsCd=02&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008235&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:02:9102432644",
+      "panId": "BN-0008235",
       "relatedPanId": "",
-      "title": "[인천]26-7차 신혼·신생아Ⅰ,Ⅱ(전세형)매입임대 예비자 변경발표일 안내(09.17공고)"
+      "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432643&ccrCnntSysDsCd=02&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008231&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:02:9102432643",
+      "panId": "BN-0008231",
       "relatedPanId": "",
-      "title": "[서울]26년 3차 청년,신혼신생아 매입임대 예비자발표 연기 안내('26.09.17.공고)"
+      "title": "태장국민임대지구 근린생활시설용지 입찰 공급 공고"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=7000020002&ccrCnntSysDsCd=01&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008230&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:01:7000020002",
+      "panId": "BN-0008230",
       "relatedPanId": "",
-      "title": "울산효문 지원시설용지 등 입찰 공급 공고 개찰결과 및 계약체결 안내"
+      "title": "남원주역세권 점포겸용 단독주택용지 입찰 공급 공고"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008225&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008217&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "BN-0008225",
+      "panId": "BN-0008217",
       "relatedPanId": "",
-      "title": "빛그린 국가산업단지 보유토지(관리구역) 수의계약 공급 공고(18개월 거치 5년 무이자)"
+      "title": "진해자은3 공공주택지구 종교시설용지 수의계약 공급 공고(3년 무이자 할부)"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008213&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021179&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "BN-0008213",
+      "panId": "2015122300021179",
       "relatedPanId": "",
-      "title": "행정중심복합도시 6-3생활권 블록형단독주택용지 공급공고"
+      "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021177&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021177",
+      "relatedPanId": "",
+      "title": "광주우산1, 광주선운2, 광주효천1, 광주송화8, 광주첨단3, 광양와우, 여수서교 LH희망상가 입점자 모집공고(공공지원형)"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021174&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021174",
+      "relatedPanId": "",
+      "title": "춘천석사3 영구임대상가 입점자 모집 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021167",
+      "relatedPanId": "",
+      "title": "동해천곡5단지 50년 공공임대 예비입주자 모집"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102835666&ccrCnntSysDsCd=03&mi=1079",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "bbs:03:9102835666",
+      "relatedPanId": "",
+      "title": "[신청현황게시] [2026.11.16 공고]충주시지역 국민임대주택 예비입주자 모집 신청현황(접수일 : 26.12.07)_충주연수7단지"
     }
   ],
-  "receptionStarts": [
-    {
-      "alertId": "lh:614a2ccdac8917b1f7ce83b17798e0c5",
-      "applicationEnd": "2026-12-10",
-      "applicationStart": "2026-12-08",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-10",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-08"
-        }
-      ],
-      "category": "rental",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-      "detectedAt": "2026-12-08T01:11:13+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "0325488921b57db39c308c94d2e2a4b6842f12f2a767f8c29de38374ba6d7a15",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "의왕월암A-1,A-3블록신혼희망타운행복주택입주자모집공고",
-      "officialStarts": [
-        "2026-12-08"
-      ],
-      "panId": "2015122300021137",
-      "postedAt": "2026-11-25",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "rental"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
-      "type": "행복주택"
-    },
-    {
-      "alertId": "lh:592d2b447482af3e78f83f3e9c877ff2",
-      "applicationEnd": "2026-12-08",
-      "applicationStart": "2026-12-08",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-08",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-08"
-        },
-        {
-          "end": "2026-12-08",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-08",
-          "start": "2026-12-08"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008161&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-08T01:11:13+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "bfbccf1aee764cd8836ab829308ee914bc50692141b5c47f8658eb49344f7eec",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "남양주별내지구도시지원시설용지공급공고[12개월거치,3년무이자및토지리턴제]",
-      "officialStarts": [
-        "2026-12-08"
-      ],
-      "panId": "BN-0008161",
-      "postedAt": "2026-11-17",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "남양주별내지구 도시지원시설용지 공급공고[12개월거치, 3년 무이자 및 토지리턴제]",
-      "type": "토지"
-    },
-    {
-      "alertId": "lh:7f18a08a30077d5ba319df730f3dd30e",
-      "applicationEnd": "2026-12-08",
-      "applicationStart": "2026-12-08",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-08",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-10",
-          "start": ""
-        }
-      ],
-      "category": "rental",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021058&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026",
-      "detectedAt": "2026-12-08T01:11:13+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "4b0a5857aa0f950a7cdc92dd541ea936d641da84973a1e8e75bdb518b2994e8e",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "위례A2-7블록신혼희망타운행복주택가정어린이집운영예정자모집공고",
-      "officialStarts": [
-        "2026-12-08"
-      ],
-      "panId": "2015122300021058",
-      "postedAt": "2026-11-16",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "rental"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "위례 A2-7블록 신혼희망타운 행복주택 가정어린이집 운영예정자 모집공고",
-      "type": "가정어린이집"
-    }
-  ],
+  "receptionStarts": [],
   "schemaVersion": 1,
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
-      "calendarRowCount": 671,
-      "checkedAt": "2026-12-08T01:11:13+09:00",
+      "calendarRowCount": 687,
+      "checkedAt": "2026-12-08T14:05:24+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
-      "parsedCount": 319,
+      "parsedCount": 327,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/sc/list.do?mi=1312",
-      "totalCount": 319,
+      "totalCount": 327,
       "totalPages": 2
     },
     "documents": {
@@ -100091,11 +100221,11 @@
       "checkedPages": 1,
       "complete": true,
       "currentPage": 1,
-      "parsedCount": 78,
+      "parsedCount": 77,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/bor_ctrt_psb_dst/4/lfn_getTabChange.do?mi=31381",
-      "totalCount": 78,
+      "totalCount": 77,
       "totalPages": 1,
-      "uniqueCount": 78
+      "uniqueCount": 77
     },
     "firstComeSale": {
       "checkedPages": 1,
@@ -100130,9 +100260,9 @@
       "checkedPages": 18,
       "complete": true,
       "currentPage": 1,
-      "parsedCount": 1751,
+      "parsedCount": 1755,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/list.do?slBbsKdCd=03&mi=1079",
-      "totalCount": 1751,
+      "totalCount": 1755,
       "totalPages": 18
     },
     "supplyCommercial": {
@@ -100176,7 +100306,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-08T01:11:13+09:00",
+  "syncedAt": "2026-12-08T14:05:24+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
