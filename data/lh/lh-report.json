@@ -47533,739 +47533,130 @@
       "suwonMatch": "broadCandidate",
       "title": "[경기남부] 용인시 청년 매입임대주택 예비입주자 모집공고",
       "type": "매입임대"
-    }
-  ],
-  "alerts": [
-    {
-      "alertId": "lh:405d6550d328146b7f0ce78c63d25b2c",
-      "applicationEnd": "",
-      "applicationStart": "",
-      "broadCandidate": true,
-      "category": "notice",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432654&ccrCnntSysDsCd=02&mi=1079",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "2fa4e19696df36abc439622601275ede95d220d0c76db0fc5bd8774238e84377",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "경기남부지역본부2026년일반매입임대주택당첨자및예비자선정결과발표",
-      "panId": "bbs:02:9102432654",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "예비입주자",
-      "region": "경기남부지역본부",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "notice"
-      ],
-      "status": "",
-      "suwonMatch": "broadCandidate",
-      "title": "경기남부지역본부 2026년 일반 매입임대주택 당첨자 및 예비자 선정결과 발표",
-      "type": "매입임대"
     },
     {
-      "alertId": "lh:5dc01be77a894a3c9960feefae1a6412",
-      "applicationEnd": "2026-12-22",
-      "applicationStart": "2026-12-22",
+      "alertId": "lh:d0c725c1da5bb9a63d8e67078e3e4c59",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
       "broadCandidate": true,
       "calendarSchedules": [
         {
-          "end": "2026-12-22",
+          "end": "2026-12-17",
           "label": "ì ì",
           "resultAt": "",
-          "start": "2026-12-22"
+          "start": "2026-12-17"
         },
         {
-          "end": "2026-12-22",
+          "end": "2026-12-17",
           "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-22",
-          "start": "2026-12-22"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008244&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "d6074ae6857d7099d4fc85621356eda9b4d58027ca414228d40d50421a85d74d",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "시흥목감점포겸용단독주택용지및근린생활시설용지공급공고",
-      "panId": "BN-0008244",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "시흥목감 점포겸용 단독주택용지 및 근린생활시설용지 공급공고",
-      "type": "토지"
-    },
-    {
-      "alertId": "lh:a07a945739f67e6894163ca66dd2bcb3",
-      "applicationEnd": "2026-12-16",
-      "applicationStart": "2026-12-16",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-16",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-16"
-        },
-        {
-          "end": "2026-12-16",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-16",
-          "start": "2026-12-16"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008241&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "b42c51de3d68da3a2a167cdd080a7d0e00f54b1cd73820638ac139dbba54cf70",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "양주회천종교시설용지및유치원용지공급공고",
-      "panId": "BN-0008241",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "양주회천 종교시설용지 및 유치원용지 공급 공고",
-      "type": "토지"
-    },
-    {
-      "alertId": "lh:f139b13bbb3ad1d1f11df5b25d242870",
-      "applicationEnd": "2026-12-16",
-      "applicationStart": "2026-12-16",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-16",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-16"
-        },
-        {
-          "end": "2026-12-16",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-16",
-          "start": "2026-12-16"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008240&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "d61f8d2a2c3cb918581ccbff1e1cdadd8732c31a01ff4723905bea1cb9b08d52",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "양주회천지구주유소용지공급공고",
-      "panId": "BN-0008240",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "양주회천지구 주유소용지 공급 공고",
-      "type": "토지"
-    },
-    {
-      "alertId": "lh:bb13358ca4b9e5e6253663353517c9e1",
-      "applicationEnd": "2026-12-22",
-      "applicationStart": "2026-12-09",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-22",
-          "label": "ì ìì¤",
-          "resultAt": "2026-12-29",
-          "start": "2026-12-09"
-        },
-        {
-          "end": "2026-12-22",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-09"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008187&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "54c0887faf0a0b0fd537357eb6d26da41831693637eeb19133f2ef99272b0e25",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "의왕포일2도시지원시설용지공급공고",
-      "panId": "BN-0008187",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "접수중",
-      "suwonMatch": "broadCandidate",
-      "title": "의왕포일2 도시지원시설용지 공급 공고",
-      "type": "토지"
-    },
-    {
-      "alertId": "lh:a7c446da138d8b59b27d9ba414efeca4",
-      "applicationEnd": "2026-12-17",
-      "applicationStart": "2026-12-15",
-      "broadCandidate": true,
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021198&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "5f9cfba7b42ff0dbcd13d23580ff4546ab4a9de4245faece39a758cb8fac1e7f",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "양주덕정25BL(양주덕정행복주택)LH희망상가입점자모집공고(공공지원형)",
-      "panId": "2015122300021198",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "양주덕정2 5BL(양주덕정행복주택) LH희망상가 입점자 모집공고(공공지원형)",
-      "type": "임대상가(추첨)"
-    },
-    {
-      "alertId": "lh:6ef8db4799266c94d53a694dc4c9dd80",
-      "applicationEnd": "2026-12-17",
-      "applicationStart": "2026-12-15",
-      "broadCandidate": true,
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021197&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "dd510adbe29da844a7ee87fb955642b341dc5dfcceb887059f522b618eafe390",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "하남감일A6BL(감일스윗시티6단지)LH희망상가입점자모집공고(공공지원형)",
-      "panId": "2015122300021197",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "하남감일 A6BL(감일스윗시티6단지) LH희망상가 입점자 모집공고(공공지원형)",
-      "type": "임대상가(추첨)"
-    },
-    {
-      "alertId": "lh:2364ec5c0368cf6549d84c34c97f1727",
-      "applicationEnd": "2026-12-17",
-      "applicationStart": "2026-12-15",
-      "broadCandidate": true,
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021196&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "1ff0a16b9a3741894554d71937ba240b2530afd51fb1813ce42f2c3c1ba3e897",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "하남감일A3BL(감일스윗시티8단지)LH희망상가입점자모집공고(공공지원형)",
-      "panId": "2015122300021196",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "하남감일 A3BL(감일스윗시티8단지) LH희망상가 입점자 모집공고(공공지원형)",
-      "type": "임대상가(추첨)"
-    },
-    {
-      "alertId": "lh:86ea1e2ca5624961d90410fb7eb2686f",
-      "applicationEnd": "2026-12-17",
-      "applicationStart": "2026-12-15",
-      "broadCandidate": true,
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021195&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "6611ca5632c21c5a650ad8fd7a61efb3a43f5d82ec4aa473b1d7dcd5a9d85e85",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "양주옥정A3BL(양주옥정LH3단지)LH희망상가입점자모집공고(공공지원형)",
-      "panId": "2015122300021195",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "양주옥정 A3BL(양주옥정LH3단지) LH희망상가 입점자 모집공고(공공지원형)",
-      "type": "임대상가(추첨)"
-    },
-    {
-      "alertId": "lh:1f7a7d891c0e501903a3feee30ffd399",
-      "applicationEnd": "2026-12-17",
-      "applicationStart": "2026-12-15",
-      "broadCandidate": true,
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021194&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "ed288a19f7744cd722854ae37927bca2c7b372b8d0d571bb48ebb04317f34e40",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "양주옥정A25BL(옥정25단지)LH희망상가입점자모집공고(공공지원형)",
-      "panId": "2015122300021194",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "양주옥정 A25BL(옥정25단지) LH희망상가 입점자 모집공고(공공지원형)",
-      "type": "임대상가(추첨)"
-    },
-    {
-      "alertId": "lh:6caf2d5ff47f10c956186869f36e62bb",
-      "applicationEnd": "2026-12-17",
-      "applicationStart": "2026-12-15",
-      "broadCandidate": true,
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021193&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "1e3b5e169d52265a276a02b8c058639b8bec8772710e39749ca74440a060c9f0",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "양주회천A25BLLH희망상가입점자모집공고(공공지원형)",
-      "panId": "2015122300021193",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "양주회천 A25BL LH희망상가 입점자 모집공고(공공지원형)",
-      "type": "임대상가(추첨)"
-    },
-    {
-      "alertId": "lh:f538eb137804913060a046d60bff320d",
-      "applicationEnd": "2026-12-17",
-      "applicationSchedules": [
-        {
-          "end": "2026-12-16",
-          "label": "최초입찰",
-          "start": "2026-12-16"
-        },
-        {
-          "end": "2026-12-17",
-          "label": "재입찰",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         }
       ],
-      "applicationStart": "2026-12-16",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-16"
-        }
-      ],
       "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021190&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "75b01ffe1994abd4861f1ea0b790443a961174aef19606da1200ae9fe197ce42",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "하남감일A3BL(감일스윗시티8단지)LH희망상가입점자모집공고(일반형)",
-      "panId": "2015122300021190",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "하남감일 A3BL(감일스윗시티8단지) LH희망상가 입점자 모집공고(일반형)",
-      "type": "임대상가(입찰)"
-    },
-    {
-      "alertId": "lh:d75c7ec9f18e070ac131fce12c92ca8c",
-      "applicationEnd": "2026-12-17",
-      "applicationSchedules": [
-        {
-          "end": "2026-12-16",
-          "label": "최초입찰",
-          "start": "2026-12-16"
-        },
-        {
-          "end": "2026-12-17",
-          "label": "재입찰",
-          "start": "2026-12-17"
-        }
-      ],
-      "applicationStart": "2026-12-16",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-16"
-        }
-      ],
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021189&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "772f17e57ad9471c58bacf808258fc9a52587221f1878cc691ea1d115d783494",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "하남감일A2BL(감일스윗시티7단지)LH희망상가입점자모집공고(일반형)",
-      "panId": "2015122300021189",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "하남감일 A2BL(감일스윗시티7단지) LH희망상가 입점자 모집공고(일반형)",
-      "type": "임대상가(입찰)"
-    },
-    {
-      "alertId": "lh:452716d9039f438d43d438a261fd6327",
-      "applicationEnd": "2026-12-17",
-      "applicationSchedules": [
-        {
-          "end": "2026-12-16",
-          "label": "최초입찰",
-          "start": "2026-12-16"
-        },
-        {
-          "end": "2026-12-17",
-          "label": "재입찰",
-          "start": "2026-12-17"
-        }
-      ],
-      "applicationStart": "2026-12-16",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-16"
-        }
-      ],
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021188&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "6e5c017f8aa6a9d943abf4a7b12330d5b4ce3fb52afe79512e35edabc347dff7",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "양주고읍A13BL(양주고읍LH13단지)LH희망상가입점자모집공고(일반형)",
-      "panId": "2015122300021188",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "양주고읍 A13BL(양주고읍LH13단지) LH희망상가 입점자 모집공고(일반형)",
-      "type": "임대상가(입찰)"
-    },
-    {
-      "alertId": "lh:635c4eb0214d9253b8ef5feb2b83b2a3",
-      "applicationEnd": "2026-12-17",
-      "applicationSchedules": [
-        {
-          "end": "2026-12-16",
-          "label": "최초입찰",
-          "start": "2026-12-16"
-        },
-        {
-          "end": "2026-12-17",
-          "label": "재입찰",
-          "start": "2026-12-17"
-        }
-      ],
-      "applicationStart": "2026-12-16",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-16"
-        }
-      ],
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021187&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "caaa63de8df867926f631d09b5a7e7bd5d2537ce1bdd496286d955b60346b0f1",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "needsReview": false,
-      "noticeFamily": "남양주별내A1-2BL(별가람마을1-2단지)LH희망상가입점자모집공고(일반형)",
-      "panId": "2015122300021187",
-      "postedAt": "2026-12-09",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "relatedPanId": "",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "남양주별내 A1-2BL(별가람마을 1-2단지) LH희망상가 입점자 모집공고(일반형)",
-      "type": "임대상가(입찰)"
-    },
-    {
-      "alertId": "lh:0a53db3586541ef218be9b83a5279288",
-      "applicationEnd": "2026-12-09",
-      "applicationStart": "2026-12-09",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-09",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-09"
-        },
-        {
-          "end": "2026-12-09",
-          "label": "ì ìë§ê°",
-          "resultAt": "2026-12-09",
-          "start": "2026-12-09"
-        }
-      ],
-      "category": "land",
       "confirmedRegions": [
         "수원"
       ],
       "correction": false,
       "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008196&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002926&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "detectedAt": "2026-12-10T14:36:14+09:00",
       "directSuwon": true,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "7a438955fb6235b2fe1f81ced332e4895e2a947d9a8af4c2e10e09f7e6c011ff",
+      "eventSignature": "d072f1039fbf5fcb6a5bf22a44214c2eb20bd38d9566847cdc94060279342ae7",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "needsReview": false,
+      "noticeFamily": "수원우만3단지영구임대상가입점자모집공고",
+      "panId": "LN-0002926",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "relatedPanId": "",
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "direct",
+      "title": "수원우만3단지 영구임대상가 입점자 모집공고",
+      "type": "임대상가(추첨)"
+    },
+    {
+      "alertId": "lh:bb35e2adfc87c7df35393c2a4a81c75a",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "2015122300021172",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-10T14:36:14+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "515548c7f9b4246c3c4dd0bc76460283463a61f6c8db765b6edea5c08a54753b",
+      "kind": "correction",
+      "kinds": [
+        "correction"
+      ],
+      "needsReview": false,
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "panId": "2015122300021191",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "relatedPanId": "2015122300021172",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:d03213e939756b413bf07f2e6271ae74",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-10T14:36:14+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "7895f7f4318dda51c63cf394988ba1f9a719e9eeb65156fc5595c591cae741c3",
       "fields": [
         "status",
         "detailTextHash"
@@ -48276,9 +47667,67 @@
         "statusChanged"
       ],
       "needsReview": false,
-      "noticeFamily": "[3년무이자]수원당수2지구상업용지(상업1-1)재공급공고",
-      "panId": "BN-0008196",
-      "postedAt": "2026-11-18",
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "panId": "2015122300021172",
+      "postedAt": "2026-12-07",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "rental"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:d2a9fc1a9ff8885fea02646648bef935",
+      "applicationEnd": "2026-11-18",
+      "applicationStart": "2026-11-18",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-11-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-11-18"
+        },
+        {
+          "end": "2026-11-18",
+          "label": "ì ìë§ê°",
+          "resultAt": "2026-11-18",
+          "start": "2026-11-18"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008123&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-10T14:36:14+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "6a407573752127dcf7881b0cf4d759428a7115f1e546bacb05238b88ca53c239",
+      "fields": [
+        "detailTextHash",
+        "attachments"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "attachmentChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "수원당수지구도시지원시설용지공급공고",
+      "panId": "BN-0008123",
+      "postedAt": "2026-10-28",
       "recruitmentKind": "공고 내용 확인 필요",
       "region": "경기도",
       "requiresSuwonReview": false,
@@ -48286,57 +47735,212 @@
       "roomCount": null,
       "roomCountStatus": "확인 필요",
       "sourceNames": [
-        "calendar",
         "land"
       ],
       "status": "접수마감",
       "suwonMatch": "direct",
-      "title": "[3년 무이자] 수원당수2지구 상업용지(상업1-1) 재공급 공고",
+      "title": "수원당수지구 도시지원시설용지 공급공고",
       "type": "토지"
-    },
+    }
+  ],
+  "alerts": [
     {
-      "alertId": "lh:83edba43f2053c16bc0dfa9499994f04",
-      "applicationEnd": "2026-11-25",
-      "applicationStart": "2026-11-25",
+      "alertId": "lh:d0c725c1da5bb9a63d8e67078e3e4c59",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
       "broadCandidate": true,
       "calendarSchedules": [
         {
-          "end": "2026-11-25",
+          "end": "2026-12-17",
           "label": "ì ì",
           "resultAt": "",
-          "start": "2026-11-25"
+          "start": "2026-12-17"
         },
         {
-          "end": "2026-11-25",
-          "label": "ì ìë§ê°",
-          "resultAt": "2026-11-25",
-          "start": "2026-11-25"
+          "end": "2026-12-17",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
         }
       ],
-      "category": "land",
+      "category": "commercial",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002926&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "detectedAt": "2026-12-10T14:36:14+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "d072f1039fbf5fcb6a5bf22a44214c2eb20bd38d9566847cdc94060279342ae7",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "needsReview": false,
+      "noticeFamily": "수원우만3단지영구임대상가입점자모집공고",
+      "panId": "LN-0002926",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "relatedPanId": "",
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "direct",
+      "title": "수원우만3단지 영구임대상가 입점자 모집공고",
+      "type": "임대상가(추첨)"
+    },
+    {
+      "alertId": "lh:bb35e2adfc87c7df35393c2a4a81c75a",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "2015122300021172",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-10T14:36:14+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "515548c7f9b4246c3c4dd0bc76460283463a61f6c8db765b6edea5c08a54753b",
+      "kind": "correction",
+      "kinds": [
+        "correction"
+      ],
+      "needsReview": false,
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "panId": "2015122300021191",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "relatedPanId": "2015122300021172",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:d03213e939756b413bf07f2e6271ae74",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
       "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008093&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-10T14:36:14+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "bd3b744919851601245e88364a9ebb012815b88ca761055c03996c9787da4866",
+      "eventSignature": "7895f7f4318dda51c63cf394988ba1f9a719e9eeb65156fc5595c591cae741c3",
       "fields": [
+        "status",
         "detailTextHash"
       ],
       "kind": "changed",
       "kinds": [
-        "changed"
+        "changed",
+        "statusChanged"
       ],
       "needsReview": false,
-      "noticeFamily": "양주회천협의양도종교,주유소,유치원용지공급공고(일반실수요자신청불가)",
-      "panId": "BN-0008093",
-      "postedAt": "2026-10-20",
-      "recruitmentKind": "공고 내용 확인 필요",
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "panId": "2015122300021172",
+      "postedAt": "2026-12-07",
+      "recruitmentKind": "예비입주자",
       "region": "경기도",
       "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "rental"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:d2a9fc1a9ff8885fea02646648bef935",
+      "applicationEnd": "2026-11-18",
+      "applicationStart": "2026-11-18",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-11-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-11-18"
+        },
+        {
+          "end": "2026-11-18",
+          "label": "ì ìë§ê°",
+          "resultAt": "2026-11-18",
+          "start": "2026-11-18"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008123&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-10T14:36:14+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "6a407573752127dcf7881b0cf4d759428a7115f1e546bacb05238b88ca53c239",
+      "fields": [
+        "detailTextHash",
+        "attachments"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "attachmentChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "수원당수지구도시지원시설용지공급공고",
+      "panId": "BN-0008123",
+      "postedAt": "2026-10-28",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": false,
       "reviewReason": [],
       "roomCount": null,
       "roomCountStatus": "확인 필요",
@@ -48344,110 +47948,92 @@
         "land"
       ],
       "status": "접수마감",
-      "suwonMatch": "broadCandidate",
-      "title": "양주회천 협의양도 종교, 주유소, 유치원용지 공급공고(일반 실수요자 신청 불가)",
+      "suwonMatch": "direct",
+      "title": "수원당수지구 도시지원시설용지 공급공고",
       "type": "토지"
-    },
-    {
-      "alertId": "lh:5919916e8b53c72e2eb3f63b351bd341",
-      "applicationEnd": "2026-09-21",
-      "applicationStart": "2026-09-17",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-09-21",
-          "label": "ì ìë§ê°",
-          "resultAt": "2026-12-09",
-          "start": "2026-09-17"
-        }
-      ],
-      "category": "rental",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020702&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "6e759aca8cd5aec500de6f927d73db4182ae5eca6022eabdb5a81901ca587246",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "needsReview": false,
-      "noticeFamily": "[경기남부]용인시신혼·신생아매입임대주택Ⅱ(전세형)예비입주자모집공고",
-      "panId": "2015122300020702",
-      "postedAt": "2026-09-07",
-      "recruitmentKind": "예비입주자",
-      "region": "경기도",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "rental"
-      ],
-      "status": "접수마감",
-      "suwonMatch": "broadCandidate",
-      "title": "[경기남부] 용인시 신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
-      "type": "매입임대"
-    },
-    {
-      "alertId": "lh:208ccffd352ea9357e751ff382d16c62",
-      "applicationEnd": "2026-09-21",
-      "applicationStart": "2026-09-17",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-09-21",
-          "label": "ì ìë§ê°",
-          "resultAt": "2026-12-09",
-          "start": "2026-09-17"
-        }
-      ],
-      "category": "rental",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020699&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "detectedAt": "2026-12-09T23:57:09+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "3809676c9d8e09b9a00f45857de8f0a9a8cba82c92a8e8b7e262728804c1a438",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "needsReview": false,
-      "noticeFamily": "[경기남부]용인시청년매입임대주택예비입주자모집공고",
-      "panId": "2015122300020699",
-      "postedAt": "2026-09-07",
-      "recruitmentKind": "예비입주자",
-      "region": "경기도",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "rental"
-      ],
-      "status": "접수마감",
-      "suwonMatch": "broadCandidate",
-      "title": "[경기남부] 용인시 청년 매입임대주택 예비입주자 모집공고",
-      "type": "매입임대"
     }
   ],
   "broadCandidates": [
+    {
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002926&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "needsReview": false,
+      "noticeFamily": "수원우만3단지영구임대상가입점자모집공고",
+      "panId": "LN-0002926",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "title": "수원우만3단지 영구임대상가 입점자 모집공고",
+      "type": "임대상가(추첨)"
+    },
+    {
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "2015122300021172",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "needsReview": false,
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "panId": "2015122300021191",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
     {
       "applicationEnd": "",
       "applicationStart": "",
@@ -48456,6 +48042,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432654&ccrCnntSysDsCd=02&mi=1079",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48497,6 +48084,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008244&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48567,6 +48155,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008241&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48609,6 +48198,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008240&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48651,6 +48241,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008187&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48679,6 +48270,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021198&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48706,6 +48298,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021197&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48733,6 +48326,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021196&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48760,6 +48354,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021195&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48787,6 +48382,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021194&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48814,6 +48410,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021193&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48861,6 +48458,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021190&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48909,6 +48507,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021189&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -48957,6 +48556,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021188&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -49005,6 +48605,7 @@
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
+      "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021187&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
@@ -49283,10 +48884,9 @@
       "roomCount": null,
       "roomCountStatus": "확인 필요",
       "sourceNames": [
-        "calendar",
         "rental"
       ],
-      "status": "공고중",
+      "status": "정정공고중",
       "title": "20261207_부천시 행복주택 예비입주자 모집공고",
       "type": "행복주택"
     },
@@ -99926,143 +99526,7 @@
   ],
   "changed": [
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021182&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "status",
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021182",
-      "title": "[정정공고]충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008206&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "fields": [
-        "status",
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "BN-0008206",
-      "title": "[부산명지1단계] 주차장용지(주20) 재공급 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002914&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "LN-0002914",
-      "title": "부산모라3단지 임대상가 입점자 모집공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021136&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "status",
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021136",
-      "title": "충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021129&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
-      "fields": [
-        "status",
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021129",
-      "title": "익산어양4단지 50년 공공임대주택 예비입주자 모집"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021055",
-      "title": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021054",
-      "title": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008196&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "fields": [
-        "status",
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "BN-0008196",
-      "title": "[3년 무이자] 수원당수2지구 상업용지(상업1-1) 재공급 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021111&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-      "fields": [
-        "status",
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021111",
-      "title": "[정정공고]대전광역시 유성구(유성타워)·대덕구(주은반석) 국민임대(매입형)주택 입주자격완화 예비입주자모집"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021075&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021075",
-      "title": "대전광역시 유성구(유성타워)·대덕구(주은반석) 국민임대(매입형)주택 입주자격완화 예비입주자모집"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008093&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432666&ccrCnntSysDsCd=02&mi=1079",
       "fields": [
         "detailTextHash"
       ],
@@ -100070,62 +99534,138 @@
       "kinds": [
         "changed"
       ],
-      "panId": "BN-0008093",
-      "title": "양주회천 협의양도 종교, 주유소, 유치원용지 공급공고(일반 실수요자 신청 불가)"
+      "panId": "bbs:02:9102432666",
+      "title": "[안내] 고양장항 A-2,A-4,A-5블록 신혼희망타운(공공분양) 잔여세대 계약체결 안내"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020842&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "fields": [
-        "applicationStart"
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "2015122300021172",
+      "title": "20261207_부천시 행복주택 예비입주자 모집공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008215&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008215",
+      "title": "충주호암 업무시설용지 재공급 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021135&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "2015122300021135",
+      "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021005&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026",
+      "fields": [
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed"
+      ],
+      "panId": "2015122300021005",
+      "title": "인천계양 A3블록 가정어린이집 운영예정자 모집공고(1회차)"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020990&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "fields": [
+        "applicationEnd",
+        "detailTextHash"
       ],
       "kind": "changed",
       "kinds": [
         "changed",
         "deadlineChanged"
       ],
-      "panId": "2015122300020842",
-      "title": "[제주지역본부-제주시] 청년 매입임대주택 예비입주자 모집 공고"
+      "panId": "2015122300020990",
+      "title": "수서역세권 A1BL 희망상가 선착순 수의계약 및 렌트프리 모집공고"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020702&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008123&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "panId": "2015122300020702",
-      "title": "[경기남부] 용인시 신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020699&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "panId": "2015122300020699",
-      "title": "[경기남부] 용인시 청년 매입임대주택 예비입주자 모집공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/bor_ctrt_psb_dst/1/lfn_getTabChange.do?mi=201526",
-      "fields": [
-        "currentlyListed"
+        "detailTextHash",
+        "attachments"
       ],
       "kind": "changed",
       "kinds": [
         "changed",
-        "inventoryUnavailable"
+        "attachmentChanged"
       ],
-      "panId": "first:firstComeSale:4f8af2d8093f57b24c4c7d36",
-      "title": "익산평화(08,주환) 1"
+      "panId": "BN-0008123",
+      "title": "수원당수지구 도시지원시설용지 공급공고"
     }
   ],
   "collectionVersion": 2,
   "directSuwon": [
+    {
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002926&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "needsReview": false,
+      "noticeFamily": "수원우만3단지영구임대상가입점자모집공고",
+      "panId": "LN-0002926",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "title": "수원우만3단지 영구임대상가 입점자 모집공고",
+      "type": "임대상가(추첨)"
+    },
     {
       "applicationEnd": "",
       "applicationStart": "",
@@ -102914,324 +102454,84 @@
   ],
   "new": [
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432668&ccrCnntSysDsCd=02&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432669&ccrCnntSysDsCd=02&mi=1079",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:02:9102432668",
+      "panId": "bbs:02:9102432669",
       "relatedPanId": "",
-      "title": "[강원지역본부] 26-3차 청년매입임대주택 예비 입주자 발표일 안내"
+      "title": "[당첨자발표 연기]부천영상 지역전략산업지원 행복주택 예비입주자 모집('26.08.18공고)"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432667&ccrCnntSysDsCd=02&mi=1079",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002926&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "bbs:02:9102432667",
+      "panId": "LN-0002926",
       "relatedPanId": "",
-      "title": "대전광역시 유성구 국민임대 예비입주자 모집 접수결과 안내"
+      "title": "수원우만3단지 영구임대상가 입점자 모집공고"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432666&ccrCnntSysDsCd=02&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432666",
-      "relatedPanId": "",
-      "title": "[안내] 고양장항 A-2,A-4,A-5블록 신혼희망타운(공공분양) 잔여세대 계약체결 안내"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432665&ccrCnntSysDsCd=02&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432665",
-      "relatedPanId": "",
-      "title": "[안내] 고양지축 B-1블록 공공분양주택 잔여세대 계약체결 안내"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432664&ccrCnntSysDsCd=02&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432664",
-      "relatedPanId": "",
-      "title": "광주전남혁신 빛가람LH3단지 일반매각 공고 잔여세대 목록(2026.12.09 기준)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432663&ccrCnntSysDsCd=02&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432663",
-      "relatedPanId": "",
-      "title": "[서울]26년 3차 청년 매입임대 예비자발표일 변경 안내('26.09.17.공고)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432662&ccrCnntSysDsCd=02&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432662",
-      "relatedPanId": "",
-      "title": "원주무실 A-2블록 공공분양주택 계약가능세대현황 게시('26.12. 9. 기준)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432661&ccrCnntSysDsCd=02&mi=1080",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432661",
-      "relatedPanId": "",
-      "title": "[서울본부 기존주택] 2026년 기존주택 매입 QnA ('26.12.09. 기준)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432658&ccrCnntSysDsCd=02&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432658",
-      "relatedPanId": "",
-      "title": "한남대학교 캠퍼스혁신파크 11월 신청기업 배정결과 및 잔여호실 게시"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432654&ccrCnntSysDsCd=02&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432654",
-      "relatedPanId": "",
-      "title": "경기남부지역본부 2026년 일반 매입임대주택 당첨자 및 예비자 선정결과 발표"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432652&ccrCnntSysDsCd=02&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432652",
-      "relatedPanId": "",
-      "title": "대구신서13,14 / 경산삼주봉황1,2 동호지정 순번 당첨자 발표 및 계약일정 안내"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432650&ccrCnntSysDsCd=02&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:02:9102432650",
-      "relatedPanId": "",
-      "title": "한남대학교 캠퍼스혁신파크 연구기관 모집결과 게시"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=7000020005&ccrCnntSysDsCd=01&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:01:7000020005",
-      "relatedPanId": "",
-      "title": "남양주양정역세권 기업이전용지 필지지정 결과 및 계약체결 안내"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=7000020004&ccrCnntSysDsCd=01&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:01:7000020004",
-      "relatedPanId": "",
-      "title": "[부산명지1단계] 주차장용지(주20) 재공급 공고 개찰결과 안내"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=7000020003&ccrCnntSysDsCd=01&mi=1079",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "bbs:01:7000020003",
-      "relatedPanId": "",
-      "title": "인천남동도시첨단산업단지 생활대책용지 1차 매입신청 결과 및 계약체결 안내"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008244&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "BN-0008244",
-      "relatedPanId": "",
-      "title": "시흥목감 점포겸용 단독주택용지 및 근린생활시설용지 공급공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008241&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "BN-0008241",
-      "relatedPanId": "",
-      "title": "양주회천 종교시설용지 및 유치원용지 공급 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008240&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "BN-0008240",
-      "relatedPanId": "",
-      "title": "양주회천지구 주유소용지 공급 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008234&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "BN-0008234",
-      "relatedPanId": "",
-      "title": "경산대임 이주자택지(점포겸용 단독주택용지) 최종(2차)공급 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008187&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "BN-0008187",
-      "relatedPanId": "",
-      "title": "의왕포일2 도시지원시설용지 공급 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021198&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021198",
-      "relatedPanId": "",
-      "title": "양주덕정2 5BL(양주덕정행복주택) LH희망상가 입점자 모집공고(공공지원형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021197&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021197",
-      "relatedPanId": "",
-      "title": "하남감일 A6BL(감일스윗시티6단지) LH희망상가 입점자 모집공고(공공지원형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021196&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021196",
-      "relatedPanId": "",
-      "title": "하남감일 A3BL(감일스윗시티8단지) LH희망상가 입점자 모집공고(공공지원형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021195&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021195",
-      "relatedPanId": "",
-      "title": "양주옥정 A3BL(양주옥정LH3단지) LH희망상가 입점자 모집공고(공공지원형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021194&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021194",
-      "relatedPanId": "",
-      "title": "양주옥정 A25BL(옥정25단지) LH희망상가 입점자 모집공고(공공지원형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021193&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021193",
-      "relatedPanId": "",
-      "title": "양주회천 A25BL LH희망상가 입점자 모집공고(공공지원형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021190&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021190",
-      "relatedPanId": "",
-      "title": "하남감일 A3BL(감일스윗시티8단지) LH희망상가 입점자 모집공고(일반형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021189&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021189",
-      "relatedPanId": "",
-      "title": "하남감일 A2BL(감일스윗시티7단지) LH희망상가 입점자 모집공고(일반형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021188&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021188",
-      "relatedPanId": "",
-      "title": "양주고읍 A13BL(양주고읍LH13단지) LH희망상가 입점자 모집공고(일반형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021187&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
-      "kind": "new",
-      "kinds": [
-        "new"
-      ],
-      "panId": "2015122300021187",
-      "relatedPanId": "",
-      "title": "남양주별내 A1-2BL(별가람마을 1-2단지) LH희망상가 입점자 모집공고(일반형)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021183&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "kind": "correction",
       "kinds": [
         "correction"
       ],
-      "panId": "2015122300021183",
-      "relatedPanId": "2015122300020842",
-      "title": "[정정공고][제주지역본부-제주시] 청년 매입임대주택 예비입주자 모집 공고"
+      "panId": "2015122300021191",
+      "relatedPanId": "2015122300021172",
+      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021181&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021186&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "kind": "new",
       "kinds": [
         "new"
       ],
-      "panId": "2015122300021181",
+      "panId": "2015122300021186",
       "relatedPanId": "",
-      "title": "영암남풍 고령자복지주택(영구임대) 소득기준완화 예비입주자 모집"
+      "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021180&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021180",
+      "relatedPanId": "",
+      "title": "제주아라 임대상가 입점자 모집 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021176",
+      "relatedPanId": "",
+      "title": "제천서부 통합공공임대주택 최초 입주자모집공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021154",
+      "relatedPanId": "",
+      "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021150",
+      "relatedPanId": "",
+      "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)"
     }
   ],
   "receptionStarts": [],
@@ -103239,14 +102539,14 @@
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
-      "calendarRowCount": 724,
-      "checkedAt": "2026-12-09T23:57:09+09:00",
+      "calendarRowCount": 739,
+      "checkedAt": "2026-12-10T14:36:14+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
-      "parsedCount": 339,
+      "parsedCount": 344,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/sc/list.do?mi=1312",
-      "totalCount": 339,
+      "totalCount": 344,
       "totalPages": 2
     },
     "documents": {
@@ -103341,9 +102641,9 @@
       "checkedPages": 18,
       "complete": true,
       "currentPage": 1,
-      "parsedCount": 1774,
+      "parsedCount": 1775,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/list.do?slBbsKdCd=03&mi=1079",
-      "totalCount": 1774,
+      "totalCount": 1775,
       "totalPages": 18
     },
     "supplyCommercial": {
@@ -103387,8 +102687,52 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-09T23:57:09+09:00",
+  "syncedAt": "2026-12-10T14:36:14+09:00",
   "targetRegions": [
+    {
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002926&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "needsReview": false,
+      "noticeFamily": "수원우만3단지영구임대상가입점자모집공고",
+      "panId": "LN-0002926",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "title": "수원우만3단지 영구임대상가 입점자 모집공고",
+      "type": "임대상가(추첨)"
+    },
     {
       "applicationEnd": "",
       "applicationStart": "",
