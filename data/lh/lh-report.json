@@ -101169,46 +101169,7 @@
       "type": "선착순 계약"
     }
   ],
-  "changed": [
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021127&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021127",
-      "title": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021126&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021126",
-      "title": "[전남광주통합특별시] 일반 매입임대주택 예비입주자 모집 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021135&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "panId": "2015122300021135",
-      "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)"
-    }
-  ],
+  "changed": [],
   "collectionVersion": 2,
   "directSuwon": [
     {
@@ -104094,7 +104055,7 @@
   "supplementalSources": {
     "calendar": {
       "calendarRowCount": 780,
-      "checkedAt": "2026-12-12T13:06:27+09:00",
+      "checkedAt": "2026-12-13T04:33:12+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
@@ -104241,7 +104202,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-12T13:06:27+09:00",
+  "syncedAt": "2026-12-13T04:33:12+09:00",
   "targetRegions": [
     {
       "applicationEnd": "2026-12-17",
