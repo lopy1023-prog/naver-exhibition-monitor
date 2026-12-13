@@ -48973,9 +48973,140 @@
       "suwonMatch": "direct",
       "title": "[정정공고][경기남부] 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고",
       "type": "매입임대"
+    },
+    {
+      "alertId": "lh:2b588c55f47f1ae23b53b415c2e105d8",
+      "applicationEnd": "2026-12-15",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-14",
+          "label": "최초입찰",
+          "start": "2026-12-14"
+        },
+        {
+          "end": "2026-12-15",
+          "label": "재입찰",
+          "start": "2026-12-15"
+        }
+      ],
+      "applicationStart": "2026-12-14",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-15",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-14"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021141&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
+      "detectedAt": "2026-12-14T08:51:03+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "2e6caf678a6e5e82b3c3e77c8bec49b06292573e36690fb13ed3124b0a7222e6",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[경기남부지역본부]수원시·시흥시매입임대상가(일반형)입점자모집공고",
+      "officialStarts": [
+        "2026-12-14"
+      ],
+      "panId": "2015122300021141",
+      "postedAt": "2026-12-03",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "direct",
+      "title": "[경기남부지역본부] 수원시·시흥시 매입임대상가(일반형) 입점자 모집공고",
+      "type": "임대상가(입찰)"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "alertId": "lh:2b588c55f47f1ae23b53b415c2e105d8",
+      "applicationEnd": "2026-12-15",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-14",
+          "label": "최초입찰",
+          "start": "2026-12-14"
+        },
+        {
+          "end": "2026-12-15",
+          "label": "재입찰",
+          "start": "2026-12-15"
+        }
+      ],
+      "applicationStart": "2026-12-14",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-15",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-14"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021141&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
+      "detectedAt": "2026-12-14T08:51:03+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "2e6caf678a6e5e82b3c3e77c8bec49b06292573e36690fb13ed3124b0a7222e6",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[경기남부지역본부]수원시·시흥시매입임대상가(일반형)입점자모집공고",
+      "officialStarts": [
+        "2026-12-14"
+      ],
+      "panId": "2015122300021141",
+      "postedAt": "2026-12-03",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "direct",
+      "title": "[경기남부지역본부] 수원시·시흥시 매입임대상가(일반형) 입점자 모집공고",
+      "type": "임대상가(입찰)"
+    }
+  ],
   "broadCandidates": [
     {
       "applicationEnd": "",
@@ -104049,13 +104180,79 @@
     }
   ],
   "new": [],
-  "receptionStarts": [],
+  "receptionStarts": [
+    {
+      "alertId": "lh:2b588c55f47f1ae23b53b415c2e105d8",
+      "applicationEnd": "2026-12-15",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-14",
+          "label": "최초입찰",
+          "start": "2026-12-14"
+        },
+        {
+          "end": "2026-12-15",
+          "label": "재입찰",
+          "start": "2026-12-15"
+        }
+      ],
+      "applicationStart": "2026-12-14",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-15",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-14"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021141&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
+      "detectedAt": "2026-12-14T08:51:03+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "2e6caf678a6e5e82b3c3e77c8bec49b06292573e36690fb13ed3124b0a7222e6",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[경기남부지역본부]수원시·시흥시매입임대상가(일반형)입점자모집공고",
+      "officialStarts": [
+        "2026-12-14"
+      ],
+      "panId": "2015122300021141",
+      "postedAt": "2026-12-03",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "direct",
+      "title": "[경기남부지역본부] 수원시·시흥시 매입임대상가(일반형) 입점자 모집공고",
+      "type": "임대상가(입찰)"
+    }
+  ],
   "schemaVersion": 1,
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
       "calendarRowCount": 780,
-      "checkedAt": "2026-12-13T17:09:55+09:00",
+      "checkedAt": "2026-12-14T08:51:03+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
@@ -104202,7 +104399,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-13T17:09:55+09:00",
+  "syncedAt": "2026-12-14T08:51:03+09:00",
   "targetRegions": [
     {
       "applicationEnd": "2026-12-17",
