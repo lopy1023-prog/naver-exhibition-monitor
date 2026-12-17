@@ -53404,9 +53404,1432 @@
       "suwonMatch": "broadCandidate",
       "title": "평택고덕국제화계획지구 중심상업, 근린상업 및 업무시설용지 공급공고",
       "type": "토지"
+    },
+    {
+      "alertId": "lh:089bd99264dc81272e948a5a2eb9988d",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "BN-0008233",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008264&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "22903aecd73568dc45e903aaaa13e8c23a5c7d26b2ba7903ff5e904e5ada274f",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[토지리턴제]남양주진접2공공주택지구의료시설용지공급공고",
+      "panId": "BN-0008264",
+      "postedAt": "2026-12-15",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고] [토지리턴제] 남양주진접2 공공주택지구 의료시설용지 공급공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:1bbf63be1696bc783b1e6e7cd5639f91",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008253&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "62a0d412dad4f0358ea8df1f70a400f1f07a9d098d61581ac2ee334b1b97096a",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[잔금집중형납부]양주옥정근린상업시설용지입찰공고",
+      "panId": "BN-0008253",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[잔금집중형 납부] 양주옥정 근린상업시설용지 입찰 공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:7beb4769e96b932b939aa4eb4adc3ac4",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008248&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "0633f1862b387336fded9064df80ff7cbbc832753931107058773329d9af5236",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "성남복정1지구상업·준주거시설용지공급공고(1순위)",
+      "panId": "BN-0008248",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "성남복정1지구 상업·준주거시설 용지 공급 공고(1순위)",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:ab644a3dac41f2b4100ea2f60e991900",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008222&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "5fd646028175435e4469fa6c795ceb95054e7fded85896ec49398bb757e5d3a1",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[3년무이자]수원당수지구근린생활시설용지공급공고",
+      "panId": "BN-0008222",
+      "postedAt": "2026-12-02",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "direct",
+      "title": "[3년 무이자] 수원당수지구 근린생활시설용지 공급 공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:d519536227fd46fe57d2b6bbd08a828f",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008218&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "c3d8670f4fd1d83486747059f9f63e43464451cbb8260f0f8760e74f860ff43b",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "평택고덕국제화계획지구중심상업,근린상업및업무시설용지공급공고",
+      "panId": "BN-0008218",
+      "postedAt": "2026-12-02",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "평택고덕국제화계획지구 중심상업, 근린상업 및 업무시설용지 공급공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:1d3c68f0c9cc8319bd32de1cf8883c67",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ì ìì¤",
+          "resultAt": "2027-01-06",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "0000061222",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "503fe26c96b8cab2ba31e485c5a93c35c4a0b6aff6c8c14201a15e18b7d8fba8",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S1블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061233",
+      "postedAt": "2026-12-14",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "sale"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:c7f0047fdf48ff6e98cdf6f5193f1f2b",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ì ìì¤",
+          "resultAt": "2027-01-05",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "0000061221",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "0b7dd428ab97b1d40d799f6fc053a91018150e8addeac9b2b399221a83d76b33",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S3블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061232",
+      "postedAt": "2026-12-14",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "sale"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:730de4ca06dfdaf4ce47861ef2e7d09d",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-06",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "f865c3da253b74f1f87656492d96603f998592b1d62fb556fcb94d96b784063f",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S1블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061222",
+      "postedAt": "2026-12-04",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "sale"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:844ddd7537080d9e8f54d96992fece16",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-05",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "e1089d10d0583010ee3053541582305d36874dea7d47d4514a48166e9ce5bd50",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S3블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061221",
+      "postedAt": "2026-12-04",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "sale"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "alertId": "lh:089bd99264dc81272e948a5a2eb9988d",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "BN-0008233",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008264&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "22903aecd73568dc45e903aaaa13e8c23a5c7d26b2ba7903ff5e904e5ada274f",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[토지리턴제]남양주진접2공공주택지구의료시설용지공급공고",
+      "panId": "BN-0008264",
+      "postedAt": "2026-12-15",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고] [토지리턴제] 남양주진접2 공공주택지구 의료시설용지 공급공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:1bbf63be1696bc783b1e6e7cd5639f91",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008253&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "62a0d412dad4f0358ea8df1f70a400f1f07a9d098d61581ac2ee334b1b97096a",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[잔금집중형납부]양주옥정근린상업시설용지입찰공고",
+      "panId": "BN-0008253",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[잔금집중형 납부] 양주옥정 근린상업시설용지 입찰 공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:7beb4769e96b932b939aa4eb4adc3ac4",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008248&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "0633f1862b387336fded9064df80ff7cbbc832753931107058773329d9af5236",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "성남복정1지구상업·준주거시설용지공급공고(1순위)",
+      "panId": "BN-0008248",
+      "postedAt": "2026-12-10",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "성남복정1지구 상업·준주거시설 용지 공급 공고(1순위)",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:ab644a3dac41f2b4100ea2f60e991900",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008222&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "5fd646028175435e4469fa6c795ceb95054e7fded85896ec49398bb757e5d3a1",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[3년무이자]수원당수지구근린생활시설용지공급공고",
+      "panId": "BN-0008222",
+      "postedAt": "2026-12-02",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "direct",
+      "title": "[3년 무이자] 수원당수지구 근린생활시설용지 공급 공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:d519536227fd46fe57d2b6bbd08a828f",
+      "applicationEnd": "2026-12-17",
+      "applicationStart": "2026-12-17",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-17",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
+          "start": "2026-12-17"
+        },
+        {
+          "end": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-17"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008218&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "c3d8670f4fd1d83486747059f9f63e43464451cbb8260f0f8760e74f860ff43b",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "평택고덕국제화계획지구중심상업,근린상업및업무시설용지공급공고",
+      "panId": "BN-0008218",
+      "postedAt": "2026-12-02",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "평택고덕국제화계획지구 중심상업, 근린상업 및 업무시설용지 공급공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:1d3c68f0c9cc8319bd32de1cf8883c67",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ì ìì¤",
+          "resultAt": "2027-01-06",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "0000061222",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "503fe26c96b8cab2ba31e485c5a93c35c4a0b6aff6c8c14201a15e18b7d8fba8",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S1블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061233",
+      "postedAt": "2026-12-14",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "sale"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:c7f0047fdf48ff6e98cdf6f5193f1f2b",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ì ìì¤",
+          "resultAt": "2027-01-05",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "0000061221",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "0b7dd428ab97b1d40d799f6fc053a91018150e8addeac9b2b399221a83d76b33",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S3블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061232",
+      "postedAt": "2026-12-14",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "sale"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:730de4ca06dfdaf4ce47861ef2e7d09d",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-06",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "f865c3da253b74f1f87656492d96603f998592b1d62fb556fcb94d96b784063f",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S1블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061222",
+      "postedAt": "2026-12-04",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "sale"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:844ddd7537080d9e8f54d96992fece16",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-05",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "e1089d10d0583010ee3053541582305d36874dea7d47d4514a48166e9ce5bd50",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S3블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061221",
+      "postedAt": "2026-12-04",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "sale"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    }
+  ],
   "broadCandidates": [
     {
       "applicationEnd": "",
@@ -53661,14 +55084,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -53693,7 +55116,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "[정정공고] [토지리턴제] 남양주진접2 공공주택지구 의료시설용지 공급공고",
       "type": "토지"
     },
@@ -54451,14 +55874,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -54485,7 +55908,7 @@
         "calendar",
         "commercial"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "수원우만3단지 영구임대상가 입점자 모집공고",
       "type": "임대상가(추첨)"
     },
@@ -54496,14 +55919,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -54528,7 +55951,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "[잔금집중형 납부] 양주옥정 근린상업시설용지 입찰 공고",
       "type": "토지"
     },
@@ -54627,14 +56050,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -54659,7 +56082,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "성남복정1지구 상업·준주거시설 용지 공급 공고(1순위)",
       "type": "토지"
     },
@@ -54701,7 +56124,7 @@
       "sourceNames": [
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "[토지리턴제] 남양주진접2 공공주택지구 의료시설용지 공급공고",
       "type": "토지"
     },
@@ -56278,14 +57701,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -56312,7 +57735,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "[3년 무이자] 수원당수지구 근린생활시설용지 공급 공고",
       "type": "토지"
     },
@@ -56409,14 +57832,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -56441,7 +57864,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "평택고덕국제화계획지구 중심상업, 근린상업 및 업무시설용지 공급공고",
       "type": "토지"
     },
@@ -106371,7 +107794,92 @@
       "type": "선착순 계약"
     }
   ],
-  "changed": [],
+  "changed": [
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008264&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008264",
+      "title": "[정정공고] [토지리턴제] 남양주진접2 공공주택지구 의료시설용지 공급공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008253&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008253",
+      "title": "[잔금집중형 납부] 양주옥정 근린상업시설용지 입찰 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008248&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008248",
+      "title": "성남복정1지구 상업·준주거시설 용지 공급 공고(1순위)"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008222&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008222",
+      "title": "[3년 무이자] 수원당수지구 근린생활시설용지 공급 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008218&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008218",
+      "title": "평택고덕국제화계획지구 중심상업, 근린상업 및 업무시설용지 공급공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008209&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008209",
+      "title": "인천계양 근린생활시설 공급공고"
+    }
+  ],
   "collectionVersion": 2,
   "directSuwon": [
     {
@@ -106441,14 +107949,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -106475,7 +107983,7 @@
         "calendar",
         "commercial"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "수원우만3단지 영구임대상가 입점자 모집공고",
       "type": "임대상가(추첨)"
     },
@@ -106687,14 +108195,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -106721,7 +108229,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "[3년 무이자] 수원당수지구 근린생활시설용지 공급 공고",
       "type": "토지"
     },
@@ -109310,20 +110818,536 @@
       "type": "매입임대"
     }
   ],
-  "new": [],
-  "receptionStarts": [],
+  "new": [
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432709&ccrCnntSysDsCd=02&mi=1330",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "bbs:02:9102432709",
+      "relatedPanId": "",
+      "title": "인천계양 A3BL(계양신도시 리프포레) 녹색건축인증서, 제로에너지건축물 인증서 게시"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432708&ccrCnntSysDsCd=02&mi=1330",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "bbs:02:9102432708",
+      "relatedPanId": "",
+      "title": "인천계양 A2BL(계양신도시 루시안트) 녹색건축인증서, 제로에너지건축물 인증서 게시"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432707&ccrCnntSysDsCd=02&mi=1330",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "bbs:02:9102432707",
+      "relatedPanId": "",
+      "title": "경주내남 고령자복지주택 사용검사 확인증 게시"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008267&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "BN-0008267",
+      "relatedPanId": "",
+      "title": "울산우정지구 잔지 선착순 수의계약 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021221&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021221",
+      "relatedPanId": "",
+      "title": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021218&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021218",
+      "relatedPanId": "",
+      "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅱ(전세형) 예비입주자 모집공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021217&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021217",
+      "relatedPanId": "",
+      "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021216&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021216",
+      "relatedPanId": "",
+      "title": "[경남지역본부] 기숙사형 청년주택(여성전용) 예비입주자 모집공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432703&ccrCnntSysDsCd=02&mi=1079",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "bbs:02:9102432703",
+      "relatedPanId": "",
+      "title": "광주전남혁신 빛가람LH3단지 일반매각 공고 잔여세대 목록(2026.12.16 기준)"
+    }
+  ],
+  "receptionStarts": [
+    {
+      "alertId": "lh:1d3c68f0c9cc8319bd32de1cf8883c67",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ì ìì¤",
+          "resultAt": "2027-01-06",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "0000061222",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "503fe26c96b8cab2ba31e485c5a93c35c4a0b6aff6c8c14201a15e18b7d8fba8",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S1블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061233",
+      "postedAt": "2026-12-14",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "sale"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:c7f0047fdf48ff6e98cdf6f5193f1f2b",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ì ìì¤",
+          "resultAt": "2027-01-05",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "0000061221",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "0b7dd428ab97b1d40d799f6fc053a91018150e8addeac9b2b399221a83d76b33",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S3블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061232",
+      "postedAt": "2026-12-14",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "sale"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:730de4ca06dfdaf4ce47861ef2e7d09d",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-06",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "f865c3da253b74f1f87656492d96603f998592b1d62fb556fcb94d96b784063f",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S1블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061222",
+      "postedAt": "2026-12-04",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "sale"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:844ddd7537080d9e8f54d96992fece16",
+      "applicationEnd": "2026-12-18",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-16T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-15T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-17T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-18T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-17T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-15",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-18",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-15"
+        },
+        {
+          "end": "2026-12-18",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-05",
+          "start": "2026-12-15"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-17T11:53:46+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "e1089d10d0583010ee3053541582305d36874dea7d47d4514a48166e9ce5bd50",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "의정부법조타운S3블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-17T10:00:00+09:00"
+      ],
+      "panId": "0000061221",
+      "postedAt": "2026-12-04",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "sale"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    }
+  ],
   "schemaVersion": 1,
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
-      "calendarRowCount": 860,
-      "checkedAt": "2026-12-17T07:47:10+09:00",
+      "calendarRowCount": 872,
+      "checkedAt": "2026-12-17T11:53:46+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
-      "parsedCount": 382,
+      "parsedCount": 386,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/sc/list.do?mi=1312",
-      "totalCount": 382,
+      "totalCount": 386,
       "totalPages": 2
     },
     "documents": {
@@ -109399,9 +111423,9 @@
       "checkedPages": 1,
       "complete": true,
       "currentPage": 1,
-      "parsedCount": 73,
+      "parsedCount": 76,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/list.do?slBbsKdCd=05&mi=1330",
-      "totalCount": 73,
+      "totalCount": 76,
       "totalPages": 1
     },
     "movePlan": {
@@ -109418,9 +111442,9 @@
       "checkedPages": 19,
       "complete": true,
       "currentPage": 1,
-      "parsedCount": 1815,
+      "parsedCount": 1816,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/list.do?slBbsKdCd=03&mi=1079",
-      "totalCount": 1815,
+      "totalCount": 1816,
       "totalPages": 19
     },
     "supplyCommercial": {
@@ -109464,7 +111488,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-17T07:47:10+09:00",
+  "syncedAt": "2026-12-17T11:53:46+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
@@ -109563,14 +111587,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -109597,7 +111621,7 @@
         "calendar",
         "commercial"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "수원우만3단지 영구임대상가 입점자 모집공고",
       "type": "임대상가(추첨)"
     },
@@ -109861,14 +111885,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-17",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-17",
           "start": "2026-12-17"
         },
         {
           "end": "2026-12-17",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-17",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-17"
         }
       ],
@@ -109895,7 +111919,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "[3년 무이자] 수원당수지구 근린생활시설용지 공급 공고",
       "type": "토지"
     },
