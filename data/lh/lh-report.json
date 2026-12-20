@@ -56813,9 +56813,1298 @@
       "suwonMatch": "broadCandidate",
       "title": "의정부송산3단지 공임50년 예비입주자 표준모집공고문",
       "type": "공공임대"
+    },
+    {
+      "alertId": "lh:b8ed950249c29265ba3bb62fdb4d3dce",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "f0ea436fca2780e732c89c92c8dda26bfc325efffdcddcb64da92d9c1b28d245",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "2026하남시장기전세예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021224",
+      "postedAt": "2026-12-16",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+      "type": "장기전세"
+    },
+    {
+      "alertId": "lh:4864c2a34129d4c1c3f0605662f9d564",
+      "applicationEnd": "2026-12-21",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-21",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2026-12-21",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-22",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002922&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "b3f54681652bbbca63dbfc51a86bf1f27689f2f7356386a2ae329c1c139002ab",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "평택안중2단지내어린이집임차운영자선정공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "LN-0002922",
+      "postedAt": "2026-12-15",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "평택안중2 단지내 어린이집 임차운영자 선정공고",
+      "type": "임대상가(추첨)"
+    },
+    {
+      "alertId": "lh:58dd9e153f854c199af66ec2dd256733",
+      "applicationEnd": "2027-01-05",
+      "applicationSchedules": [
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2027-01-05T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2027-01-05",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2027-01-05",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-15",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "0000061220",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "83d005200cd5d23e55cac2ad17b79da6188884ca9bc560dc1838f186eec74424",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "시흥거모A-10블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "0000061230",
+      "postedAt": "2026-12-14",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "sale"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]시흥거모 A-10블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:5354aafb3de6596525ed9ff3b3d5f4f1",
+      "applicationEnd": "2027-01-05",
+      "applicationSchedules": [
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2027-01-05T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2027-01-05",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2027-01-05",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-15",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "7f4a59ac588152af83fab1740b2a98432e71a3b93533c4dad87127b0e75425b7",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "시흥거모A-10블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "0000061220",
+      "postedAt": "2026-12-11",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "sale"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "시흥거모 A-10블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:3fe4d85edcd795b8300045956ff84fad",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "2015122300021172",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "65b3f06f9ce6c5d96300af57118b751530ca9b62aabc19eabfbe8b4d3cc59958",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021191",
+      "postedAt": "2026-12-10",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:a20f410d8d0ae1124dfdb0b4b59b11a5",
+      "applicationEnd": "2026-12-21",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-21",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2026-12-21",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-21",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002923&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "f75a54aa5754eed90ca6c9eda9984a04b5a56803f358088b239e8adc389db744",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "평택합정3단지영구임대상가입점자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "LN-0002923",
+      "postedAt": "2026-12-07",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "평택합정3단지 영구임대상가 입점자 모집공고",
+      "type": "임대상가(추첨)"
+    },
+    {
+      "alertId": "lh:eb1142ac3a81e81b5bf61c8a430a263d",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "86815af0e80339c63ac7299322958e05f48de675e713dbd498fa3eb9d47f2e5b",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021172",
+      "postedAt": "2026-12-07",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "rental"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:4f44148306452605ecf39053fd7dc894",
+      "applicationEnd": "2026-12-22",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-22",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-26",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2026-12-22",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "efb056f428deb3accaf8e2323de578a76c96e5398457756008c419f5c8497304",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[경기남부]집주인임대주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021166",
+      "postedAt": "2026-12-04",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "direct",
+      "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+      "type": "집주인임대"
+    },
+    {
+      "alertId": "lh:3d0bc5145518dd81de10293d9fb6083e",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "8c9e66598cd242f109265001c759d921907e00d0338e4bec15e0e85e20b5850f",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[서울지역본부]고령자매입임대주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021105",
+      "postedAt": "2026-11-24",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "전국",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
+      "type": "매입임대"
+    },
+    {
+      "alertId": "lh:3a685d8f43e0be465ae073a75290eee4",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "6ae2dc056f4cd31f5e7609caa1379deed81db162f077c78ac48e3980fd706a77",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[서울지역본부]일반매입임대주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021086",
+      "postedAt": "2026-11-24",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "전국",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
+      "type": "매입임대"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "alertId": "lh:b8ed950249c29265ba3bb62fdb4d3dce",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "f0ea436fca2780e732c89c92c8dda26bfc325efffdcddcb64da92d9c1b28d245",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "2026하남시장기전세예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021224",
+      "postedAt": "2026-12-16",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+      "type": "장기전세"
+    },
+    {
+      "alertId": "lh:4864c2a34129d4c1c3f0605662f9d564",
+      "applicationEnd": "2026-12-21",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-21",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2026-12-21",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-22",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002922&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "b3f54681652bbbca63dbfc51a86bf1f27689f2f7356386a2ae329c1c139002ab",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "평택안중2단지내어린이집임차운영자선정공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "LN-0002922",
+      "postedAt": "2026-12-15",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "평택안중2 단지내 어린이집 임차운영자 선정공고",
+      "type": "임대상가(추첨)"
+    },
+    {
+      "alertId": "lh:58dd9e153f854c199af66ec2dd256733",
+      "applicationEnd": "2027-01-05",
+      "applicationSchedules": [
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2027-01-05T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2027-01-05",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2027-01-05",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-15",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "0000061220",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "83d005200cd5d23e55cac2ad17b79da6188884ca9bc560dc1838f186eec74424",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "시흥거모A-10블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "0000061230",
+      "postedAt": "2026-12-14",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "sale"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]시흥거모 A-10블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:5354aafb3de6596525ed9ff3b3d5f4f1",
+      "applicationEnd": "2027-01-05",
+      "applicationSchedules": [
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2027-01-05T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2027-01-05",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2027-01-05",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-15",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "7f4a59ac588152af83fab1740b2a98432e71a3b93533c4dad87127b0e75425b7",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "시흥거모A-10블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "0000061220",
+      "postedAt": "2026-12-11",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "sale"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "시흥거모 A-10블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:3fe4d85edcd795b8300045956ff84fad",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "2015122300021172",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "65b3f06f9ce6c5d96300af57118b751530ca9b62aabc19eabfbe8b4d3cc59958",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021191",
+      "postedAt": "2026-12-10",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:a20f410d8d0ae1124dfdb0b4b59b11a5",
+      "applicationEnd": "2026-12-21",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-21",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2026-12-21",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-21",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002923&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "f75a54aa5754eed90ca6c9eda9984a04b5a56803f358088b239e8adc389db744",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "평택합정3단지영구임대상가입점자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "LN-0002923",
+      "postedAt": "2026-12-07",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "평택합정3단지 영구임대상가 입점자 모집공고",
+      "type": "임대상가(추첨)"
+    },
+    {
+      "alertId": "lh:eb1142ac3a81e81b5bf61c8a430a263d",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "86815af0e80339c63ac7299322958e05f48de675e713dbd498fa3eb9d47f2e5b",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021172",
+      "postedAt": "2026-12-07",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "rental"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:4f44148306452605ecf39053fd7dc894",
+      "applicationEnd": "2026-12-22",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-22",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-26",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2026-12-22",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "efb056f428deb3accaf8e2323de578a76c96e5398457756008c419f5c8497304",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[경기남부]집주인임대주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021166",
+      "postedAt": "2026-12-04",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "direct",
+      "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+      "type": "집주인임대"
+    },
+    {
+      "alertId": "lh:3d0bc5145518dd81de10293d9fb6083e",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "8c9e66598cd242f109265001c759d921907e00d0338e4bec15e0e85e20b5850f",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[서울지역본부]고령자매입임대주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021105",
+      "postedAt": "2026-11-24",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "전국",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
+      "type": "매입임대"
+    },
+    {
+      "alertId": "lh:3a685d8f43e0be465ae073a75290eee4",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "6ae2dc056f4cd31f5e7609caa1379deed81db162f077c78ac48e3980fd706a77",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[서울지역본부]일반매입임대주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021086",
+      "postedAt": "2026-11-24",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "전국",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
+      "type": "매입임대"
+    }
+  ],
   "broadCandidates": [
     {
       "applicationEnd": "",
@@ -113214,13 +114503,658 @@
     }
   ],
   "new": [],
-  "receptionStarts": [],
+  "receptionStarts": [
+    {
+      "alertId": "lh:b8ed950249c29265ba3bb62fdb4d3dce",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "f0ea436fca2780e732c89c92c8dda26bfc325efffdcddcb64da92d9c1b28d245",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "2026하남시장기전세예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021224",
+      "postedAt": "2026-12-16",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+      "type": "장기전세"
+    },
+    {
+      "alertId": "lh:4864c2a34129d4c1c3f0605662f9d564",
+      "applicationEnd": "2026-12-21",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-21",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2026-12-21",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-22",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002922&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "b3f54681652bbbca63dbfc51a86bf1f27689f2f7356386a2ae329c1c139002ab",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "평택안중2단지내어린이집임차운영자선정공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "LN-0002922",
+      "postedAt": "2026-12-15",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "평택안중2 단지내 어린이집 임차운영자 선정공고",
+      "type": "임대상가(추첨)"
+    },
+    {
+      "alertId": "lh:58dd9e153f854c199af66ec2dd256733",
+      "applicationEnd": "2027-01-05",
+      "applicationSchedules": [
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2027-01-05T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2027-01-05",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2027-01-05",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-15",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "0000061220",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "83d005200cd5d23e55cac2ad17b79da6188884ca9bc560dc1838f186eec74424",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "시흥거모A-10블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "0000061230",
+      "postedAt": "2026-12-14",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "sale"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]시흥거모 A-10블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:5354aafb3de6596525ed9ff3b3d5f4f1",
+      "applicationEnd": "2027-01-05",
+      "applicationSchedules": [
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "협의양도인",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-04T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2027-01-04T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2027-01-05T10:00:00+09:00"
+        },
+        {
+          "end": "2027-01-05T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2027-01-05T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2027-01-05",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2027-01-05",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-15",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "7f4a59ac588152af83fab1740b2a98432e71a3b93533c4dad87127b0e75425b7",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "시흥거모A-10블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "0000061220",
+      "postedAt": "2026-12-11",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "sale"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "시흥거모 A-10블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    },
+    {
+      "alertId": "lh:3fe4d85edcd795b8300045956ff84fad",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": true,
+      "correctionOf": "2015122300021172",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "65b3f06f9ce6c5d96300af57118b751530ca9b62aabc19eabfbe8b4d3cc59958",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021191",
+      "postedAt": "2026-12-10",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:a20f410d8d0ae1124dfdb0b4b59b11a5",
+      "applicationEnd": "2026-12-21",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-21",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2026-12-21",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2026-12-21",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "commercial",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002923&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "f75a54aa5754eed90ca6c9eda9984a04b5a56803f358088b239e8adc389db744",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "평택합정3단지영구임대상가입점자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "LN-0002923",
+      "postedAt": "2026-12-07",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "commercial"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "평택합정3단지 영구임대상가 입점자 모집공고",
+      "type": "임대상가(추첨)"
+    },
+    {
+      "alertId": "lh:eb1142ac3a81e81b5bf61c8a430a263d",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "86815af0e80339c63ac7299322958e05f48de675e713dbd498fa3eb9d47f2e5b",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "20261207_부천시행복주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021172",
+      "postedAt": "2026-12-07",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "rental"
+      ],
+      "status": "정정공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+      "type": "행복주택"
+    },
+    {
+      "alertId": "lh:4f44148306452605ecf39053fd7dc894",
+      "applicationEnd": "2026-12-22",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-22",
+          "label": "ê³µê³ ì¤",
+          "resultAt": "2027-01-26",
+          "start": "2026-12-21"
+        },
+        {
+          "end": "2026-12-22",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "efb056f428deb3accaf8e2323de578a76c96e5398457756008c419f5c8497304",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[경기남부]집주인임대주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021166",
+      "postedAt": "2026-12-04",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "direct",
+      "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+      "type": "집주인임대"
+    },
+    {
+      "alertId": "lh:3d0bc5145518dd81de10293d9fb6083e",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "8c9e66598cd242f109265001c759d921907e00d0338e4bec15e0e85e20b5850f",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[서울지역본부]고령자매입임대주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021105",
+      "postedAt": "2026-11-24",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "전국",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
+      "type": "매입임대"
+    },
+    {
+      "alertId": "lh:3a685d8f43e0be465ae073a75290eee4",
+      "applicationEnd": "2026-12-23",
+      "applicationStart": "2026-12-21",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-23",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-21"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detectedAt": "2026-12-21T01:05:45+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "6ae2dc056f4cd31f5e7609caa1379deed81db162f077c78ac48e3980fd706a77",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "[서울지역본부]일반매입임대주택예비입주자모집공고",
+      "officialStarts": [
+        "2026-12-21"
+      ],
+      "panId": "2015122300021086",
+      "postedAt": "2026-11-24",
+      "receptionEvidence": "officialStartDate",
+      "recruitmentKind": "예비입주자",
+      "region": "전국",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "suwonMatch": "broadCandidate",
+      "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
+      "type": "매입임대"
+    }
+  ],
   "schemaVersion": 1,
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
       "calendarRowCount": 885,
-      "checkedAt": "2026-12-20T20:05:40+09:00",
+      "checkedAt": "2026-12-21T01:05:45+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
@@ -113367,7 +115301,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-20T20:05:40+09:00",
+  "syncedAt": "2026-12-21T01:05:45+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
