@@ -60268,60 +60268,9 @@
       "suwonMatch": "broadCandidate",
       "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]",
       "type": "토지"
-    }
-  ],
-  "alerts": [
-    {
-      "alertId": "lh:8f0f2f83ed16e7d7746e358f538ad8a6",
-      "applicationEnd": "2026-12-23",
-      "applicationStart": "2026-12-21",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-23",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-21"
-        }
-      ],
-      "category": "rental",
-      "confirmedRegions": [],
-      "correction": true,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
-      "detectedAt": "2026-12-22T04:25:20+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "42a6d23d76c943938f7f7630042364b0f27dda21781851732d76fefe9c3ec27c",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "needsReview": false,
-      "noticeFamily": "2026하남시장기전세예비입주자모집공고",
-      "panId": "2015122300021224",
-      "postedAt": "2026-12-16",
-      "recruitmentKind": "예비입주자",
-      "region": "경기도",
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "rental"
-      ],
-      "status": "접수마감",
-      "suwonMatch": "broadCandidate",
-      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
-      "type": "장기전세"
     },
     {
-      "alertId": "lh:c26b1aea6d6dd8319841cc27276d802f",
+      "alertId": "lh:3f7f825da6edd7540b71e6b71406e237",
       "applicationEnd": "2026-12-22",
       "applicationStart": "2026-12-22",
       "broadCandidate": true,
@@ -60334,7 +60283,7 @@
         },
         {
           "end": "2026-12-22",
-          "label": "ê³µê³ ì¤",
+          "label": "ì ìì¤",
           "resultAt": "2026-12-22",
           "start": "2026-12-22"
         }
@@ -60345,25 +60294,25 @@
       "correctionOf": "",
       "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008244&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-22T04:25:20+09:00",
+      "detectedAt": "2026-12-22T10:44:58+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "342f8858d74cec1f47c53147be6fd9be934507a9555c2d29d784a4adb1d8c610",
-      "kind": "receptionStart",
+      "eventSignature": "d8922eccabe19b22e9204e8bb6c9f35e2a1e525aff0502f75bc400e32c89d024",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
       "kinds": [
-        "receptionStarted"
+        "changed",
+        "statusChanged"
       ],
       "needsReview": false,
       "noticeFamily": "시흥목감점포겸용단독주택용지및근린생활시설용지공급공고",
-      "officialStarts": [
-        "2026-12-22"
-      ],
       "panId": "BN-0008244",
       "postedAt": "2026-12-09",
-      "receptionEvidence": "officialStartDate",
       "recruitmentKind": "공고 내용 확인 필요",
       "region": "경기도",
-      "requiresEligibilityReview": true,
       "requiresSuwonReview": true,
       "reviewReason": [],
       "roomCount": null,
@@ -60372,13 +60321,13 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "suwonMatch": "broadCandidate",
       "title": "시흥목감 점포겸용 단독주택용지 및 근린생활시설용지 공급공고",
       "type": "토지"
     },
     {
-      "alertId": "lh:a4903a8dd00c1483bae91d88b1062033",
+      "alertId": "lh:19273991a3b483bf65c9b3c80f069ee3",
       "applicationEnd": "2026-12-22",
       "applicationStart": "2026-12-22",
       "broadCandidate": true,
@@ -60391,7 +60340,7 @@
         },
         {
           "end": "2026-12-22",
-          "label": "ê³µê³ ì¤",
+          "label": "ì ìì¤",
           "resultAt": "2026-12-22",
           "start": "2026-12-22"
         }
@@ -60402,25 +60351,25 @@
       "correctionOf": "",
       "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008236&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-22T04:25:20+09:00",
+      "detectedAt": "2026-12-22T10:44:58+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "40e187334a0ed33ee2314d3177035c43b0b24536801e371a75af88305df23ef3",
-      "kind": "receptionStart",
+      "eventSignature": "10c2e5c1d1037b525789d247d695a66afc0b1dc82015854b7193d00a5f28ee0a",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
       "kinds": [
-        "receptionStarted"
+        "changed",
+        "statusChanged"
       ],
       "needsReview": false,
       "noticeFamily": "광명유통단지주차장용지재공급공고",
-      "officialStarts": [
-        "2026-12-22"
-      ],
       "panId": "BN-0008236",
       "postedAt": "2026-12-08",
-      "receptionEvidence": "officialStartDate",
       "recruitmentKind": "공고 내용 확인 필요",
       "region": "경기도",
-      "requiresEligibilityReview": true,
       "requiresSuwonReview": true,
       "reviewReason": [],
       "roomCount": null,
@@ -60429,13 +60378,13 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "suwonMatch": "broadCandidate",
       "title": "광명유통단지 주차장용지 재공급 공고",
       "type": "토지"
     },
     {
-      "alertId": "lh:e803cf57f39ffbc891dbbfc3ecfa4c9b",
+      "alertId": "lh:afd530be88cd780f6b3ba14dd6a85626",
       "applicationEnd": "2026-12-22",
       "applicationStart": "2026-12-22",
       "broadCandidate": true,
@@ -60448,7 +60397,7 @@
         },
         {
           "end": "2026-12-22",
-          "label": "ê³µê³ ì¤",
+          "label": "ì ìì¤",
           "resultAt": "2026-12-22",
           "start": "2026-12-22"
         }
@@ -60459,25 +60408,25 @@
       "correctionOf": "",
       "currentlyListed": true,
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008235&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-22T04:25:20+09:00",
+      "detectedAt": "2026-12-22T10:44:58+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "4d1c5baf4e70889f78dea92a0fe7f16ec4f1b8aee38c9c6002cfba7718ed9b8e",
-      "kind": "receptionStart",
+      "eventSignature": "15d7c30936074baff56ab960f050f0a26ba421278a8a8ead3241d95443f30cfe",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
       "kinds": [
-        "receptionStarted"
+        "changed",
+        "statusChanged"
       ],
       "needsReview": false,
       "noticeFamily": "성남신촌주차장용지공급공고[2년무이자할부]",
-      "officialStarts": [
-        "2026-12-22"
-      ],
       "panId": "BN-0008235",
       "postedAt": "2026-12-08",
-      "receptionEvidence": "officialStartDate",
       "recruitmentKind": "공고 내용 확인 필요",
       "region": "경기도",
-      "requiresEligibilityReview": true,
       "requiresSuwonReview": true,
       "reviewReason": [],
       "roomCount": null,
@@ -60486,7 +60435,180 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]",
+      "type": "토지"
+    }
+  ],
+  "alerts": [
+    {
+      "alertId": "lh:3f7f825da6edd7540b71e6b71406e237",
+      "applicationEnd": "2026-12-22",
+      "applicationStart": "2026-12-22",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-22",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-22"
+        },
+        {
+          "end": "2026-12-22",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-22",
+          "start": "2026-12-22"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008244&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-22T10:44:58+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "d8922eccabe19b22e9204e8bb6c9f35e2a1e525aff0502f75bc400e32c89d024",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "시흥목감점포겸용단독주택용지및근린생활시설용지공급공고",
+      "panId": "BN-0008244",
+      "postedAt": "2026-12-09",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "시흥목감 점포겸용 단독주택용지 및 근린생활시설용지 공급공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:19273991a3b483bf65c9b3c80f069ee3",
+      "applicationEnd": "2026-12-22",
+      "applicationStart": "2026-12-22",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-22",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-22"
+        },
+        {
+          "end": "2026-12-22",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-22",
+          "start": "2026-12-22"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008236&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-22T10:44:58+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "10c2e5c1d1037b525789d247d695a66afc0b1dc82015854b7193d00a5f28ee0a",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "광명유통단지주차장용지재공급공고",
+      "panId": "BN-0008236",
+      "postedAt": "2026-12-08",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
+      "suwonMatch": "broadCandidate",
+      "title": "광명유통단지 주차장용지 재공급 공고",
+      "type": "토지"
+    },
+    {
+      "alertId": "lh:afd530be88cd780f6b3ba14dd6a85626",
+      "applicationEnd": "2026-12-22",
+      "applicationStart": "2026-12-22",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-22",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-22"
+        },
+        {
+          "end": "2026-12-22",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-22",
+          "start": "2026-12-22"
+        }
+      ],
+      "category": "land",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008235&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detectedAt": "2026-12-22T10:44:58+09:00",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "15d7c30936074baff56ab960f050f0a26ba421278a8a8ead3241d95443f30cfe",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "needsReview": false,
+      "noticeFamily": "성남신촌주차장용지공급공고[2년무이자할부]",
+      "panId": "BN-0008235",
+      "postedAt": "2026-12-08",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresSuwonReview": true,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "land"
+      ],
+      "status": "접수중",
       "suwonMatch": "broadCandidate",
       "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]",
       "type": "토지"
@@ -62178,7 +62300,7 @@
         },
         {
           "end": "2026-12-22",
-          "label": "ê³µê³ ì¤",
+          "label": "ì ìì¤",
           "resultAt": "2026-12-22",
           "start": "2026-12-22"
         }
@@ -62204,7 +62326,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "시흥목감 점포겸용 단독주택용지 및 근린생활시설용지 공급공고",
       "type": "토지"
     },
@@ -62867,7 +62989,7 @@
         },
         {
           "end": "2026-12-22",
-          "label": "ê³µê³ ì¤",
+          "label": "ì ìì¤",
           "resultAt": "2026-12-22",
           "start": "2026-12-22"
         }
@@ -62893,7 +63015,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "광명유통단지 주차장용지 재공급 공고",
       "type": "토지"
     },
@@ -62910,7 +63032,7 @@
         },
         {
           "end": "2026-12-22",
-          "label": "ê³µê³ ì¤",
+          "label": "ì ìì¤",
           "resultAt": "2026-12-22",
           "start": "2026-12-22"
         }
@@ -62936,7 +63058,7 @@
         "calendar",
         "land"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]",
       "type": "토지"
     },
@@ -114158,16 +114280,18 @@
   ],
   "changed": [
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021175&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
       "fields": [
+        "status",
         "detailTextHash"
       ],
       "kind": "changed",
       "kinds": [
-        "changed"
+        "changed",
+        "statusChanged"
       ],
-      "panId": "2015122300021224",
-      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고"
+      "panId": "2015122300021175",
+      "title": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고"
     },
     {
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021186&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -114204,6 +114328,116 @@
       ],
       "panId": "2015122300021150",
       "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008244&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008244",
+      "title": "시흥목감 점포겸용 단독주택용지 및 근린생활시설용지 공급공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008237&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008237",
+      "title": "[토지리턴제] 대구연호 업무시설 및 상업시설용지 공급공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008236&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008236",
+      "title": "광명유통단지 주차장용지 재공급 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008235&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008235",
+      "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008230&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008230",
+      "title": "남원주역세권 점포겸용 단독주택용지 입찰 공급 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "2015122300021164",
+      "title": "구미인의 50년 공공임대주택 예비입주자 모집 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021162&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+      "fields": [
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed"
+      ],
+      "panId": "2015122300021162",
+      "title": "남해창선 고령자복지주택(영구) 입주자 모집 공고(2026.12.02.공고일)"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008198&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008198",
+      "title": "남청주현도 B1BL 공동주택용지 공급 공고[2순위]"
     }
   ],
   "collectionVersion": 2,
@@ -117235,192 +117469,51 @@
       "type": "매입임대"
     }
   ],
-  "new": [],
-  "receptionStarts": [
+  "new": [
     {
-      "alertId": "lh:c26b1aea6d6dd8319841cc27276d802f",
-      "applicationEnd": "2026-12-22",
-      "applicationStart": "2026-12-22",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-22",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-22"
-        },
-        {
-          "end": "2026-12-22",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-22",
-          "start": "2026-12-22"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008244&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-22T04:25:20+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "342f8858d74cec1f47c53147be6fd9be934507a9555c2d29d784a4adb1d8c610",
-      "kind": "receptionStart",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432730&ccrCnntSysDsCd=02&mi=1079",
+      "kind": "new",
       "kinds": [
-        "receptionStarted"
+        "new"
       ],
-      "needsReview": false,
-      "noticeFamily": "시흥목감점포겸용단독주택용지및근린생활시설용지공급공고",
-      "officialStarts": [
-        "2026-12-22"
-      ],
-      "panId": "BN-0008244",
-      "postedAt": "2026-12-09",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "시흥목감 점포겸용 단독주택용지 및 근린생활시설용지 공급공고",
-      "type": "토지"
+      "panId": "bbs:02:9102432730",
+      "relatedPanId": "",
+      "title": "하남감일 A3BL 희망상가(일반형) 영업업종 게시"
     },
     {
-      "alertId": "lh:a4903a8dd00c1483bae91d88b1062033",
-      "applicationEnd": "2026-12-22",
-      "applicationStart": "2026-12-22",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-22",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-22"
-        },
-        {
-          "end": "2026-12-22",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-22",
-          "start": "2026-12-22"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008236&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-22T04:25:20+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "40e187334a0ed33ee2314d3177035c43b0b24536801e371a75af88305df23ef3",
-      "kind": "receptionStart",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008276&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "kind": "correction",
       "kinds": [
-        "receptionStarted"
+        "correction"
       ],
-      "needsReview": false,
-      "noticeFamily": "광명유통단지주차장용지재공급공고",
-      "officialStarts": [
-        "2026-12-22"
-      ],
-      "panId": "BN-0008236",
-      "postedAt": "2026-12-08",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "광명유통단지 주차장용지 재공급 공고",
-      "type": "토지"
+      "panId": "BN-0008276",
+      "relatedPanId": "BN-0008210",
+      "title": "[정정공고] [부산만덕5] 근린생활시설용지 수의계약 공고[3년분할 무이자][중개알선대상토지포함]"
     },
     {
-      "alertId": "lh:e803cf57f39ffbc891dbbfc3ecfa4c9b",
-      "applicationEnd": "2026-12-22",
-      "applicationStart": "2026-12-22",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-22",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-22"
-        },
-        {
-          "end": "2026-12-22",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-22",
-          "start": "2026-12-22"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008235&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-22T04:25:20+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "4d1c5baf4e70889f78dea92a0fe7f16ec4f1b8aee38c9c6002cfba7718ed9b8e",
-      "kind": "receptionStart",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102432725&ccrCnntSysDsCd=02&mi=1079",
+      "kind": "new",
       "kinds": [
-        "receptionStarted"
+        "new"
       ],
-      "needsReview": false,
-      "noticeFamily": "성남신촌주차장용지공급공고[2년무이자할부]",
-      "officialStarts": [
-        "2026-12-22"
-      ],
-      "panId": "BN-0008235",
-      "postedAt": "2026-12-08",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "성남신촌 주차장용지 공급 공고 [2년 무이자 할부]",
-      "type": "토지"
+      "panId": "bbs:02:9102432725",
+      "relatedPanId": "",
+      "title": "남해창선 영구임대주택 예비입주자 선정 안내('26.10.02. 공고)"
     }
   ],
+  "receptionStarts": [],
   "schemaVersion": 1,
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
-      "calendarRowCount": 887,
-      "checkedAt": "2026-12-22T04:25:20+09:00",
+      "calendarRowCount": 888,
+      "checkedAt": "2026-12-22T10:44:58+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
-      "parsedCount": 391,
+      "parsedCount": 392,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/sc/list.do?mi=1312",
-      "totalCount": 391,
+      "totalCount": 392,
       "totalPages": 2
     },
     "documents": {
@@ -117515,9 +117608,9 @@
       "checkedPages": 19,
       "complete": true,
       "currentPage": 1,
-      "parsedCount": 1828,
+      "parsedCount": 1830,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/list.do?slBbsKdCd=03&mi=1079",
-      "totalCount": 1828,
+      "totalCount": 1830,
       "totalPages": 19
     },
     "supplyCommercial": {
@@ -117561,7 +117654,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-22T04:25:20+09:00",
+  "syncedAt": "2026-12-22T10:44:58+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
