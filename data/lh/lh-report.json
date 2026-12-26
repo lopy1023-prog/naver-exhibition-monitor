@@ -119657,7 +119657,7 @@
   "supplementalSources": {
     "calendar": {
       "calendarRowCount": 943,
-      "checkedAt": "2026-12-26T08:55:39+09:00",
+      "checkedAt": "2026-12-26T14:04:39+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
@@ -119804,7 +119804,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-26T08:55:39+09:00",
+  "syncedAt": "2026-12-26T14:04:39+09:00",
   "targetRegions": [
     {
       "applicationEnd": "2026-12-23",
