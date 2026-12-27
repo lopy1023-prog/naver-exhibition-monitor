@@ -62525,128 +62525,7 @@
       "type": "행복주택"
     }
   ],
-  "alerts": [
-    {
-      "alertId": "lh:003d0efd95d6e80447ea240db73671f8",
-      "applicationEnd": "2026-12-29",
-      "applicationSchedules": [
-        {
-          "end": "2026-12-28",
-          "label": "최초입찰",
-          "start": "2026-12-28"
-        },
-        {
-          "end": "2026-12-29",
-          "label": "재입찰",
-          "start": "2026-12-29"
-        }
-      ],
-      "applicationStart": "2026-12-28",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-29",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-29",
-          "start": "2026-12-28"
-        },
-        {
-          "end": "2026-12-29",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-28"
-        }
-      ],
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0001359&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=23&mi=1069",
-      "detectedAt": "2026-12-28T03:35:19+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "8a550d258858c255b540fe20d7eaea6f5ca180637a1c61ea5ad2e1d5c2d3f915",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "고양장항A2,파주운정3A22,A23블록단지내상가재분양공고",
-      "officialStarts": [
-        "2026-12-28"
-      ],
-      "panId": "BN-0001359",
-      "postedAt": "2026-12-17",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "고양장항 A2, 파주운정3 A22, A23블록 단지 내 상가 재분양 공고",
-      "type": "분양ㆍ(구)임대상가(입찰)"
-    },
-    {
-      "alertId": "lh:bd85ab09e47e0dbc4cf9bf76e400986d",
-      "applicationEnd": "2026-12-30",
-      "applicationStart": "2026-12-28",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-30",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-28"
-        }
-      ],
-      "category": "rental",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-      "detectedAt": "2026-12-28T03:35:19+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "585966cc893533f2299d64d576e33755edfc0b2f0a0be9fb47c611cc74229796",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "과천주암C2블록신혼희망타운행복주택입주자모집공고",
-      "officialStarts": [
-        "2026-12-28"
-      ],
-      "panId": "2015122300021178",
-      "postedAt": "2026-12-16",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "rental"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고",
-      "type": "행복주택"
-    }
-  ],
+  "alerts": [],
   "broadCandidates": [
     {
       "applicationEnd": "2027-01-06",
@@ -119892,134 +119771,13 @@
     }
   ],
   "new": [],
-  "receptionStarts": [
-    {
-      "alertId": "lh:003d0efd95d6e80447ea240db73671f8",
-      "applicationEnd": "2026-12-29",
-      "applicationSchedules": [
-        {
-          "end": "2026-12-28",
-          "label": "최초입찰",
-          "start": "2026-12-28"
-        },
-        {
-          "end": "2026-12-29",
-          "label": "재입찰",
-          "start": "2026-12-29"
-        }
-      ],
-      "applicationStart": "2026-12-28",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-29",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-29",
-          "start": "2026-12-28"
-        },
-        {
-          "end": "2026-12-29",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-28"
-        }
-      ],
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0001359&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=23&mi=1069",
-      "detectedAt": "2026-12-28T03:35:19+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "8a550d258858c255b540fe20d7eaea6f5ca180637a1c61ea5ad2e1d5c2d3f915",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "고양장항A2,파주운정3A22,A23블록단지내상가재분양공고",
-      "officialStarts": [
-        "2026-12-28"
-      ],
-      "panId": "BN-0001359",
-      "postedAt": "2026-12-17",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "고양장항 A2, 파주운정3 A22, A23블록 단지 내 상가 재분양 공고",
-      "type": "분양ㆍ(구)임대상가(입찰)"
-    },
-    {
-      "alertId": "lh:bd85ab09e47e0dbc4cf9bf76e400986d",
-      "applicationEnd": "2026-12-30",
-      "applicationStart": "2026-12-28",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-30",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-28"
-        }
-      ],
-      "category": "rental",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-      "detectedAt": "2026-12-28T03:35:19+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "585966cc893533f2299d64d576e33755edfc0b2f0a0be9fb47c611cc74229796",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "과천주암C2블록신혼희망타운행복주택입주자모집공고",
-      "officialStarts": [
-        "2026-12-28"
-      ],
-      "panId": "2015122300021178",
-      "postedAt": "2026-12-16",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "rental"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고",
-      "type": "행복주택"
-    }
-  ],
+  "receptionStarts": [],
   "schemaVersion": 1,
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
       "calendarRowCount": 943,
-      "checkedAt": "2026-12-28T03:35:19+09:00",
+      "checkedAt": "2026-12-28T07:38:38+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
@@ -120166,7 +119924,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-28T03:35:19+09:00",
+  "syncedAt": "2026-12-28T07:38:38+09:00",
   "targetRegions": [
     {
       "applicationEnd": "2026-12-23",
