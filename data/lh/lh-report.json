@@ -63136,46 +63136,40 @@
       "suwonMatch": "broadCandidate",
       "title": "산본가야2단지 영구임대상가 입점자 모집공고",
       "type": "임대상가(추첨)"
-    }
-  ],
-  "alerts": [
+    },
     {
-      "alertId": "lh:9f08706b27ca0eea5f9e6a65baee89a4",
-      "applicationEnd": "2026-12-28",
-      "applicationStart": "2026-12-23",
+      "alertId": "lh:f25118741490612e0d32688ab227c60b",
+      "applicationEnd": "2027-01-14",
+      "applicationStart": "2027-01-13",
       "broadCandidate": true,
       "calendarSchedules": [
         {
-          "end": "2026-12-28",
+          "end": "2027-01-14",
           "label": "ì ì",
           "resultAt": "",
-          "start": "2026-12-23"
+          "start": "2027-01-13"
         }
       ],
       "category": "rental",
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "detectedAt": "2026-12-29T05:50:46+09:00",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "detectedAt": "2026-12-29T12:23:50+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "bd405e495b59e1ab0976a6f25f46aec602665d0522d7016a9e774c4b8f7a09e1",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
+      "eventSignature": "40aa1d86e8bb9b6f2eecbd21ac3c5e92a75148a0b6cb3dc9f8d444eff2fdb66d",
+      "kind": "new",
       "kinds": [
-        "changed",
-        "statusChanged"
+        "new"
       ],
       "needsReview": false,
-      "noticeFamily": "장애인자립특화형주택여기가입주자모집공고(경기도김포시)",
-      "panId": "2015122300021213",
-      "postedAt": "2026-12-15",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "전국",
+      "noticeFamily": "문산당동1_(공임50년)예비입주자모집",
+      "panId": "2015122300021232",
+      "postedAt": "2026-12-29",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "relatedPanId": "",
       "requiresSuwonReview": true,
       "reviewReason": [],
       "roomCount": null,
@@ -63184,139 +63178,307 @@
         "calendar",
         "rental"
       ],
-      "status": "접수마감",
+      "status": "공고중",
       "suwonMatch": "broadCandidate",
-      "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
-      "type": "매입임대"
+      "title": "문산당동1_(공임50년)예비입주자모집",
+      "type": "공공임대"
     },
     {
-      "alertId": "lh:f39d8928e75e358822a81f907055a921",
-      "applicationEnd": "2026-12-29",
+      "alertId": "lh:d56edf5037088c3827b2ed63023a1fff",
+      "applicationEnd": "2026-12-30",
       "applicationSchedules": [
         {
-          "end": "2026-12-28",
-          "label": "최초입찰",
-          "start": "2026-12-28"
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-28T10:00:00+09:00"
         },
         {
-          "end": "2026-12-29",
-          "label": "재입찰",
-          "start": "2026-12-29"
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-30T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-29T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-30T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-29T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-30T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-29T10:00:00+09:00"
         }
       ],
       "applicationStart": "2026-12-28",
       "broadCandidate": true,
       "calendarSchedules": [
         {
-          "end": "2026-12-29",
+          "end": "2026-12-30",
           "label": "ì ì",
           "resultAt": "",
           "start": "2026-12-28"
         },
         {
-          "end": "2026-12-29",
+          "end": "2026-12-30",
           "label": "ì ìì¤",
-          "resultAt": "2026-12-29",
+          "resultAt": "2027-01-14",
           "start": "2026-12-28"
         }
       ],
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
+      "category": "sale",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": true,
+      "correctionOf": "0000061235",
       "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0001359&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=23&mi=1069",
-      "detectedAt": "2026-12-29T05:50:46+09:00",
-      "directSuwon": false,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061239&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-29T12:23:50+09:00",
+      "directSuwon": true,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "f61993026102879b695610ea112f7ea7725637ac1f046718c34f7fc9516d2fd3",
+      "eventSignature": "0401003bcda4d9a7ff2bf12e0160ca15a688605ad3a19d09479f578ee3f5bbcb",
       "kind": "receptionStart",
       "kinds": [
         "receptionStarted"
       ],
       "needsReview": false,
-      "noticeFamily": "고양장항A2,파주운정3A22,A23블록단지내상가재분양공고",
+      "noticeFamily": "수원당수B-3블록공공분양주택입주자모집공고",
       "officialStarts": [
-        "2026-12-29"
+        "2026-12-29T10:00:00+09:00"
       ],
-      "panId": "BN-0001359",
-      "postedAt": "2026-12-17",
-      "receptionEvidence": "officialStartDate",
+      "panId": "0000061239",
+      "postedAt": "2026-12-18",
+      "receptionEvidence": "officialStartTime",
       "recruitmentKind": "공고 내용 확인 필요",
       "region": "경기도",
       "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
+      "requiresSuwonReview": false,
       "reviewReason": [],
       "roomCount": null,
       "roomCountStatus": "확인 필요",
       "sourceNames": [
-        "calendar",
-        "commercial"
+        "calendar"
       ],
       "status": "접수중",
-      "suwonMatch": "broadCandidate",
-      "title": "고양장항 A2, 파주운정3 A22, A23블록 단지 내 상가 재분양 공고",
-      "type": "분양ㆍ(구)임대상가(입찰)"
-    },
+      "suwonMatch": "direct",
+      "title": "[정정공고]수원당수 B-3블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
+    }
+  ],
+  "alerts": [
     {
-      "alertId": "lh:e4d1136eacf7214b69ac9ec1462944ea",
-      "applicationEnd": "2026-12-29",
-      "applicationStart": "2026-12-29",
+      "alertId": "lh:f25118741490612e0d32688ab227c60b",
+      "applicationEnd": "2027-01-14",
+      "applicationStart": "2027-01-13",
       "broadCandidate": true,
       "calendarSchedules": [
         {
-          "end": "2026-12-29",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-29",
-          "start": "2026-12-29"
-        },
-        {
-          "end": "2026-12-29",
+          "end": "2027-01-14",
           "label": "ì ì",
           "resultAt": "",
-          "start": "2026-12-29"
+          "start": "2027-01-13"
         }
       ],
-      "category": "commercial",
+      "category": "rental",
       "confirmedRegions": [],
       "correction": false,
       "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002924&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "detectedAt": "2026-12-29T05:50:46+09:00",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "detectedAt": "2026-12-29T12:23:50+09:00",
       "directSuwon": false,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "6a5894c689564bc65fd1f8574a5e94c930bb4b0e72a70015a8953e13f2183e77",
-      "kind": "receptionStart",
+      "eventSignature": "40aa1d86e8bb9b6f2eecbd21ac3c5e92a75148a0b6cb3dc9f8d444eff2fdb66d",
+      "kind": "new",
       "kinds": [
-        "receptionStarted"
+        "new"
       ],
       "needsReview": false,
-      "noticeFamily": "산본가야2단지영구임대상가입점자모집공고",
-      "officialStarts": [
-        "2026-12-29"
-      ],
-      "panId": "LN-0002924",
-      "postedAt": "2026-12-11",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
+      "noticeFamily": "문산당동1_(공임50년)예비입주자모집",
+      "panId": "2015122300021232",
+      "postedAt": "2026-12-29",
+      "recruitmentKind": "예비입주자",
       "region": "경기도",
-      "requiresEligibilityReview": true,
+      "relatedPanId": "",
       "requiresSuwonReview": true,
       "reviewReason": [],
       "roomCount": null,
       "roomCountStatus": "확인 필요",
       "sourceNames": [
         "calendar",
-        "commercial"
+        "rental"
       ],
       "status": "공고중",
       "suwonMatch": "broadCandidate",
-      "title": "산본가야2단지 영구임대상가 입점자 모집공고",
-      "type": "임대상가(추첨)"
+      "title": "문산당동1_(공임50년)예비입주자모집",
+      "type": "공공임대"
+    },
+    {
+      "alertId": "lh:d56edf5037088c3827b2ed63023a1fff",
+      "applicationEnd": "2026-12-30",
+      "applicationSchedules": [
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-30T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-29T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-30T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-29T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-30T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-29T10:00:00+09:00"
+        }
+      ],
+      "applicationStart": "2026-12-28",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2026-12-30",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2026-12-28"
+        },
+        {
+          "end": "2026-12-30",
+          "label": "ì ìì¤",
+          "resultAt": "2027-01-14",
+          "start": "2026-12-28"
+        }
+      ],
+      "category": "sale",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": true,
+      "correctionOf": "0000061235",
+      "currentlyListed": true,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061239&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-29T12:23:50+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "0401003bcda4d9a7ff2bf12e0160ca15a688605ad3a19d09479f578ee3f5bbcb",
+      "kind": "receptionStart",
+      "kinds": [
+        "receptionStarted"
+      ],
+      "needsReview": false,
+      "noticeFamily": "수원당수B-3블록공공분양주택입주자모집공고",
+      "officialStarts": [
+        "2026-12-29T10:00:00+09:00"
+      ],
+      "panId": "0000061239",
+      "postedAt": "2026-12-18",
+      "receptionEvidence": "officialStartTime",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기도",
+      "requiresEligibilityReview": true,
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar"
+      ],
+      "status": "접수중",
+      "suwonMatch": "direct",
+      "title": "[정정공고]수원당수 B-3블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
     }
   ],
   "broadCandidates": [
+    {
+      "applicationEnd": "2027-01-14",
+      "applicationStart": "2027-01-13",
+      "broadCandidate": true,
+      "calendarSchedules": [
+        {
+          "end": "2027-01-14",
+          "label": "ì ì",
+          "resultAt": "",
+          "start": "2027-01-13"
+        }
+      ],
+      "category": "rental",
+      "confirmedRegions": [],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "directSuwon": false,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "needsReview": false,
+      "noticeFamily": "문산당동1_(공임50년)예비입주자모집",
+      "panId": "2015122300021232",
+      "postedAt": "2026-12-29",
+      "recruitmentKind": "예비입주자",
+      "region": "경기도",
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "calendar",
+        "rental"
+      ],
+      "status": "공고중",
+      "title": "문산당동1_(공임50년)예비입주자모집",
+      "type": "공공임대"
+    },
     {
       "applicationEnd": "",
       "applicationStart": "",
@@ -64758,14 +64920,14 @@
       "calendarSchedules": [
         {
           "end": "2026-12-29",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-29",
+          "label": "ì ì",
+          "resultAt": "",
           "start": "2026-12-29"
         },
         {
           "end": "2026-12-29",
-          "label": "ì ì",
-          "resultAt": "",
+          "label": "ì ìì¤",
+          "resultAt": "2026-12-29",
           "start": "2026-12-29"
         }
       ],
@@ -64790,7 +64952,7 @@
         "calendar",
         "commercial"
       ],
-      "status": "공고중",
+      "status": "접수중",
       "title": "산본가야2단지 영구임대상가 입점자 모집공고",
       "type": "임대상가(추첨)"
     },
@@ -117532,19 +117694,6 @@
       "title": "[경남지역본부] 기숙사형 청년주택(여성전용) 예비입주자 모집공고"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "status"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "statusChanged"
-      ],
-      "panId": "2015122300021213",
-      "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)"
-    },
-    {
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021212&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "fields": [
         "detailTextHash"
@@ -117555,6 +117704,34 @@
       ],
       "panId": "2015122300021212",
       "title": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021211&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "2015122300021211",
+      "title": "장성삼계 행복주택 예비입주자 모집(2026.12.15)"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021210&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "2015122300021210",
+      "title": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)"
     },
     {
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021204&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -117581,7 +117758,62 @@
       "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고(261215)"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020325&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021185&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "2015122300021185",
+      "title": "원주태장8 행복주택 예비입주자 모집"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002929&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "fields": [
+        "status"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "LN-0002929",
+      "title": "광주쌍촌 임대상가 입점자 모집공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008231&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "BN-0008231",
+      "title": "태장국민임대지구 근린생활시설용지 입찰 공급 공고"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "fields": [
+        "status",
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed",
+        "statusChanged"
+      ],
+      "panId": "2015122300021167",
+      "title": "동해천곡5단지 50년 공공임대 예비입주자 모집"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008224&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
       "fields": [
         "detailTextHash"
       ],
@@ -117589,8 +117821,8 @@
       "kinds": [
         "changed"
       ],
-      "panId": "2015122300020325",
-      "title": "부산연지자이2차 잔여세대 일반매각 공고 (선착순 동호지정)"
+      "panId": "BN-0008224",
+      "title": "대구국가산업단지 2단계 산업시설용지 공급 공고"
     }
   ],
   "collectionVersion": 2,
@@ -120841,147 +121073,147 @@
       "type": "매입임대"
     }
   ],
-  "new": [],
+  "new": [
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008291&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "BN-0008291",
+      "relatedPanId": "",
+      "title": "[부산명지1단계] 주차장용지(주20) 선착순 수의계약 공고[중개알선대상토지포함]"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021232",
+      "relatedPanId": "",
+      "title": "문산당동1_(공임50년)예비입주자모집"
+    }
+  ],
   "receptionStarts": [
     {
-      "alertId": "lh:f39d8928e75e358822a81f907055a921",
-      "applicationEnd": "2026-12-29",
+      "alertId": "lh:d56edf5037088c3827b2ed63023a1fff",
+      "applicationEnd": "2026-12-30",
       "applicationSchedules": [
         {
-          "end": "2026-12-28",
-          "label": "최초입찰",
-          "start": "2026-12-28"
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "다자녀특별(85㎡이하)",
+          "start": "2026-12-28T10:00:00+09:00"
         },
         {
-          "end": "2026-12-29",
-          "label": "재입찰",
-          "start": "2026-12-29"
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "신혼부부특별",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "생애최초특별",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "노부모부양특별(85㎡이하)",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "기관추천",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-28T17:00:00+09:00",
+          "label": "신생아특별",
+          "start": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-30T17:00:00+09:00",
+          "label": "일반공급(우선)",
+          "start": "2026-12-29T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-30T17:00:00+09:00",
+          "label": "일반공급(추첨)",
+          "start": "2026-12-29T10:00:00+09:00"
+        },
+        {
+          "end": "2026-12-30T17:00:00+09:00",
+          "label": "신생아 우선공급",
+          "start": "2026-12-29T10:00:00+09:00"
         }
       ],
       "applicationStart": "2026-12-28",
       "broadCandidate": true,
       "calendarSchedules": [
         {
-          "end": "2026-12-29",
+          "end": "2026-12-30",
           "label": "ì ì",
           "resultAt": "",
           "start": "2026-12-28"
         },
         {
-          "end": "2026-12-29",
+          "end": "2026-12-30",
           "label": "ì ìì¤",
-          "resultAt": "2026-12-29",
+          "resultAt": "2027-01-14",
           "start": "2026-12-28"
         }
       ],
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
+      "category": "sale",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": true,
+      "correctionOf": "0000061235",
       "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0001359&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=23&mi=1069",
-      "detectedAt": "2026-12-29T05:50:46+09:00",
-      "directSuwon": false,
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061239&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "detectedAt": "2026-12-29T12:23:50+09:00",
+      "directSuwon": true,
       "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "f61993026102879b695610ea112f7ea7725637ac1f046718c34f7fc9516d2fd3",
+      "eventSignature": "0401003bcda4d9a7ff2bf12e0160ca15a688605ad3a19d09479f578ee3f5bbcb",
       "kind": "receptionStart",
       "kinds": [
         "receptionStarted"
       ],
       "needsReview": false,
-      "noticeFamily": "고양장항A2,파주운정3A22,A23블록단지내상가재분양공고",
+      "noticeFamily": "수원당수B-3블록공공분양주택입주자모집공고",
       "officialStarts": [
-        "2026-12-29"
+        "2026-12-29T10:00:00+09:00"
       ],
-      "panId": "BN-0001359",
-      "postedAt": "2026-12-17",
-      "receptionEvidence": "officialStartDate",
+      "panId": "0000061239",
+      "postedAt": "2026-12-18",
+      "receptionEvidence": "officialStartTime",
       "recruitmentKind": "공고 내용 확인 필요",
       "region": "경기도",
       "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
+      "requiresSuwonReview": false,
       "reviewReason": [],
       "roomCount": null,
       "roomCountStatus": "확인 필요",
       "sourceNames": [
-        "calendar",
-        "commercial"
+        "calendar"
       ],
       "status": "접수중",
-      "suwonMatch": "broadCandidate",
-      "title": "고양장항 A2, 파주운정3 A22, A23블록 단지 내 상가 재분양 공고",
-      "type": "분양ㆍ(구)임대상가(입찰)"
-    },
-    {
-      "alertId": "lh:e4d1136eacf7214b69ac9ec1462944ea",
-      "applicationEnd": "2026-12-29",
-      "applicationStart": "2026-12-29",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-29",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-29",
-          "start": "2026-12-29"
-        },
-        {
-          "end": "2026-12-29",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-29"
-        }
-      ],
-      "category": "commercial",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002924&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "detectedAt": "2026-12-29T05:50:46+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "6a5894c689564bc65fd1f8574a5e94c930bb4b0e72a70015a8953e13f2183e77",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "산본가야2단지영구임대상가입점자모집공고",
-      "officialStarts": [
-        "2026-12-29"
-      ],
-      "panId": "LN-0002924",
-      "postedAt": "2026-12-11",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "commercial"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "산본가야2단지 영구임대상가 입점자 모집공고",
-      "type": "임대상가(추첨)"
+      "suwonMatch": "direct",
+      "title": "[정정공고]수원당수 B-3블록 공공분양주택 입주자모집공고",
+      "type": "분양주택"
     }
   ],
   "schemaVersion": 1,
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
-      "calendarRowCount": 954,
-      "checkedAt": "2026-12-29T05:50:46+09:00",
+      "calendarRowCount": 956,
+      "checkedAt": "2026-12-29T12:23:50+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
-      "parsedCount": 415,
+      "parsedCount": 416,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/sc/list.do?mi=1312",
-      "totalCount": 415,
+      "totalCount": 416,
       "totalPages": 2
     },
     "documents": {
@@ -121122,7 +121354,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-29T05:50:46+09:00",
+  "syncedAt": "2026-12-29T12:23:50+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
