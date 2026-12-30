@@ -63508,65 +63508,7 @@
       "type": "토지"
     }
   ],
-  "alerts": [
-    {
-      "alertId": "lh:a55168c4e81d543916bb9747a21865ea",
-      "applicationEnd": "2026-12-30",
-      "applicationStart": "2026-12-30",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-30",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-30",
-          "start": "2026-12-30"
-        },
-        {
-          "end": "2026-12-30",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-30"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008242&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-30T04:03:41+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "86e95b5e67a833efcbe9ac2d7018a72009c69265c7b66b158602f710450f05db",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "고양덕은종교시설용지공급공고(3년무이자)",
-      "officialStarts": [
-        "2026-12-30"
-      ],
-      "panId": "BN-0008242",
-      "postedAt": "2026-12-08",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "고양덕은 종교시설용지 공급공고(3년 무이자)",
-      "type": "토지"
-    }
-  ],
+  "alerts": [],
   "broadCandidates": [
     {
       "applicationEnd": "",
@@ -117884,20 +117826,28 @@
       "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고(261215)"
     },
     {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0007974&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020906&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "fields": [
-        "applicationEnd",
-        "status",
         "detailTextHash"
       ],
       "kind": "changed",
       "kinds": [
-        "changed",
-        "statusChanged",
-        "deadlineChanged"
+        "changed"
       ],
-      "panId": "BN-0007974",
-      "title": "[지역맞춤형(거치형) 토지리턴제] 대구신서 혁신도시 유통업무용지 수의계약 공급공고"
+      "panId": "2015122300020906",
+      "title": "광주전남혁신 빛가람LH3단지 잔여세대 일반매각 공고(상시, 선착순 동호지정)"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020799&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "fields": [
+        "detailTextHash"
+      ],
+      "kind": "changed",
+      "kinds": [
+        "changed"
+      ],
+      "panId": "2015122300020799",
+      "title": "광주전남혁신 빛가람LH1단지 잔여세대 일반매각 공고(상시, 선착순 동호지정)"
     }
   ],
   "collectionVersion": 2,
@@ -121149,71 +121099,13 @@
     }
   ],
   "new": [],
-  "receptionStarts": [
-    {
-      "alertId": "lh:a55168c4e81d543916bb9747a21865ea",
-      "applicationEnd": "2026-12-30",
-      "applicationStart": "2026-12-30",
-      "broadCandidate": true,
-      "calendarSchedules": [
-        {
-          "end": "2026-12-30",
-          "label": "ê³µê³ ì¤",
-          "resultAt": "2026-12-30",
-          "start": "2026-12-30"
-        },
-        {
-          "end": "2026-12-30",
-          "label": "ì ì",
-          "resultAt": "",
-          "start": "2026-12-30"
-        }
-      ],
-      "category": "land",
-      "confirmedRegions": [],
-      "correction": false,
-      "correctionOf": "",
-      "currentlyListed": true,
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008242&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "detectedAt": "2026-12-30T04:03:41+09:00",
-      "directSuwon": false,
-      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
-      "eventSignature": "86e95b5e67a833efcbe9ac2d7018a72009c69265c7b66b158602f710450f05db",
-      "kind": "receptionStart",
-      "kinds": [
-        "receptionStarted"
-      ],
-      "needsReview": false,
-      "noticeFamily": "고양덕은종교시설용지공급공고(3년무이자)",
-      "officialStarts": [
-        "2026-12-30"
-      ],
-      "panId": "BN-0008242",
-      "postedAt": "2026-12-08",
-      "receptionEvidence": "officialStartDate",
-      "recruitmentKind": "공고 내용 확인 필요",
-      "region": "경기도",
-      "requiresEligibilityReview": true,
-      "requiresSuwonReview": true,
-      "reviewReason": [],
-      "roomCount": null,
-      "roomCountStatus": "확인 필요",
-      "sourceNames": [
-        "calendar",
-        "land"
-      ],
-      "status": "공고중",
-      "suwonMatch": "broadCandidate",
-      "title": "고양덕은 종교시설용지 공급공고(3년 무이자)",
-      "type": "토지"
-    }
-  ],
+  "receptionStarts": [],
   "schemaVersion": 1,
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
       "calendarRowCount": 956,
-      "checkedAt": "2026-12-30T04:03:41+09:00",
+      "checkedAt": "2026-12-30T09:28:54+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
@@ -121360,7 +121252,7 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-30T04:03:41+09:00",
+  "syncedAt": "2026-12-30T09:28:54+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
