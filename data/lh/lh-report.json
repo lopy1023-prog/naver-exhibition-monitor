@@ -64640,10 +64640,118 @@
       "suwonMatch": "direct",
       "title": "[정정공고]수원당수 B-3블록 공공분양주택 입주자모집공고",
       "type": "분양주택"
+    },
+    {
+      "alertId": "lh:2a496fb65e97bf64cd98674225e044c0",
+      "applicationEnd": "",
+      "applicationStart": "",
+      "broadCandidate": true,
+      "category": "notice",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=810085574&ccrCnntSysDsCd=04&mi=1079",
+      "detectedAt": "2026-12-31T10:54:39+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "a95f58d35a281c8ce250b3f78ca51a79fcf7fb8303a29eb4e9bfc2eed3ef9809",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "needsReview": false,
+      "noticeFamily": "수원당수A5블록단지내상가선착순수의계약공고일정안내",
+      "panId": "bbs:04:810085574",
+      "postedAt": "2026-12-31",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기남부지역본부",
+      "relatedPanId": "",
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "notice"
+      ],
+      "status": "",
+      "suwonMatch": "direct",
+      "title": "수원당수 A5블록 단지내상가 선착순 수의계약 공고 일정 변경 안내",
+      "type": "분양ㆍ임대상가(입찰)"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "alertId": "lh:2a496fb65e97bf64cd98674225e044c0",
+      "applicationEnd": "",
+      "applicationStart": "",
+      "broadCandidate": true,
+      "category": "notice",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=810085574&ccrCnntSysDsCd=04&mi=1079",
+      "detectedAt": "2026-12-31T10:54:39+09:00",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "eventSignature": "a95f58d35a281c8ce250b3f78ca51a79fcf7fb8303a29eb4e9bfc2eed3ef9809",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "needsReview": false,
+      "noticeFamily": "수원당수A5블록단지내상가선착순수의계약공고일정안내",
+      "panId": "bbs:04:810085574",
+      "postedAt": "2026-12-31",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기남부지역본부",
+      "relatedPanId": "",
+      "requiresSuwonReview": false,
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "notice"
+      ],
+      "status": "",
+      "suwonMatch": "direct",
+      "title": "수원당수 A5블록 단지내상가 선착순 수의계약 공고 일정 변경 안내",
+      "type": "분양ㆍ임대상가(입찰)"
+    }
+  ],
   "broadCandidates": [
+    {
+      "applicationEnd": "",
+      "applicationStart": "",
+      "broadCandidate": true,
+      "category": "notice",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=810085574&ccrCnntSysDsCd=04&mi=1079",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "needsReview": false,
+      "noticeFamily": "수원당수A5블록단지내상가선착순수의계약공고일정안내",
+      "panId": "bbs:04:810085574",
+      "postedAt": "2026-12-31",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기남부지역본부",
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "notice"
+      ],
+      "status": "",
+      "title": "수원당수 A5블록 단지내상가 선착순 수의계약 공고 일정 변경 안내",
+      "type": "분양ㆍ임대상가(입찰)"
+    },
     {
       "applicationEnd": "",
       "applicationStart": "",
@@ -119551,84 +119659,38 @@
       "type": "선착순 계약"
     }
   ],
-  "changed": [
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021274&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "panId": "2015122300021274",
-      "title": "[정정공고]세종시 분양전환형 든든전세주택 입주자 모집공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021269&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "panId": "2015122300021269",
-      "title": "[기존임차인]세종시 분양전환형 든든전세주택 입주자 모집공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021268&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "panId": "2015122300021268",
-      "title": "세종시 분양전환형 든든전세주택 입주자 모집공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020761&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "panId": "2015122300020761",
-      "title": "[대전충남] 2026년 9월 신혼·신생아 I 매입임대주택 예비입주자 모집 공고"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020098&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "fields": [
-        "detailTextHash"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed"
-      ],
-      "panId": "2015122300020098",
-      "title": "창원시 매입임대 잔여주택 일반매각 선착순 동호지정 공고(상시, 유주택자 계약가능)"
-    },
-    {
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019811&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "fields": [
-        "applicationEnd",
-        "calendarSchedules"
-      ],
-      "kind": "changed",
-      "kinds": [
-        "changed",
-        "deadlineChanged"
-      ],
-      "panId": "2015122300019811",
-      "title": "대구노원한신더휴 잔여세대 선착순 일반매각 공고 [선착순 동·호지정, 유주택자 계약가능]"
-    }
-  ],
+  "changed": [],
   "collectionVersion": 2,
   "directSuwon": [
+    {
+      "applicationEnd": "",
+      "applicationStart": "",
+      "broadCandidate": true,
+      "category": "notice",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=810085574&ccrCnntSysDsCd=04&mi=1079",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "needsReview": false,
+      "noticeFamily": "수원당수A5블록단지내상가선착순수의계약공고일정안내",
+      "panId": "bbs:04:810085574",
+      "postedAt": "2026-12-31",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기남부지역본부",
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "notice"
+      ],
+      "status": "",
+      "title": "수원당수 A5블록 단지내상가 선착순 수의계약 공고 일정 변경 안내",
+      "type": "분양ㆍ임대상가(입찰)"
+    },
     {
       "applicationEnd": "",
       "applicationStart": "",
@@ -122984,20 +123046,51 @@
       "type": "매입임대"
     }
   ],
-  "new": [],
+  "new": [
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=810085574&ccrCnntSysDsCd=04&mi=1079",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "bbs:04:810085574",
+      "relatedPanId": "",
+      "title": "수원당수 A5블록 단지내상가 선착순 수의계약 공고 일정 변경 안내"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=7000020023&ccrCnntSysDsCd=01&mi=1079",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "bbs:01:7000020023",
+      "relatedPanId": "",
+      "title": "고양덕은 종교용지 개찰결과 게시"
+    },
+    {
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+      "kind": "new",
+      "kinds": [
+        "new"
+      ],
+      "panId": "2015122300021214",
+      "relatedPanId": "",
+      "title": "완도중도 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.31.공고)"
+    }
+  ],
   "receptionStarts": [],
   "schemaVersion": 1,
   "sourceStatus": "ok",
   "supplementalSources": {
     "calendar": {
-      "calendarRowCount": 1047,
-      "checkedAt": "2026-12-31T06:28:10+09:00",
+      "calendarRowCount": 1053,
+      "checkedAt": "2026-12-31T10:54:39+09:00",
       "checkedDays": 62,
       "checkedPages": 2,
       "complete": true,
-      "parsedCount": 444,
+      "parsedCount": 445,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/sc/list.do?mi=1312",
-      "totalCount": 444,
+      "totalCount": 445,
       "totalPages": 2
     },
     "documents": {
@@ -123092,9 +123185,9 @@
       "checkedPages": 19,
       "complete": true,
       "currentPage": 1,
-      "parsedCount": 1866,
+      "parsedCount": 1868,
       "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/list.do?slBbsKdCd=03&mi=1079",
-      "totalCount": 1866,
+      "totalCount": 1868,
       "totalPages": 19
     },
     "supplyCommercial": {
@@ -123138,8 +123231,37 @@
       "uniqueCount": 95
     }
   },
-  "syncedAt": "2026-12-31T06:28:10+09:00",
+  "syncedAt": "2026-12-31T10:54:39+09:00",
   "targetRegions": [
+    {
+      "applicationEnd": "",
+      "applicationStart": "",
+      "broadCandidate": true,
+      "category": "notice",
+      "confirmedRegions": [
+        "수원"
+      ],
+      "correction": false,
+      "correctionOf": "",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=810085574&ccrCnntSysDsCd=04&mi=1079",
+      "directSuwon": true,
+      "eligibilityStatus": "개별 공고의 자격·순위·대상자별 접수 일정 확인 필요",
+      "needsReview": false,
+      "noticeFamily": "수원당수A5블록단지내상가선착순수의계약공고일정안내",
+      "panId": "bbs:04:810085574",
+      "postedAt": "2026-12-31",
+      "recruitmentKind": "공고 내용 확인 필요",
+      "region": "경기남부지역본부",
+      "reviewReason": [],
+      "roomCount": null,
+      "roomCountStatus": "확인 필요",
+      "sourceNames": [
+        "notice"
+      ],
+      "status": "",
+      "title": "수원당수 A5블록 단지내상가 선착순 수의계약 공고 일정 변경 안내",
+      "type": "분양ㆍ임대상가(입찰)"
+    },
     {
       "applicationEnd": "",
       "applicationStart": "",
