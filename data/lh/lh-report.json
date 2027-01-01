@@ -126879,7 +126879,7 @@
   "supplementalSources": {
     "calendar": {
       "calendarRowCount": 319,
-      "checkedAt": "2027-01-01T20:36:29+09:00",
+      "checkedAt": "2027-01-02T04:01:30+09:00",
       "checkedDays": 59,
       "checkedPages": 2,
       "complete": true,
@@ -127026,7 +127026,7 @@
       "uniqueCount": 0
     }
   },
-  "syncedAt": "2027-01-01T20:36:29+09:00",
+  "syncedAt": "2027-01-02T04:01:30+09:00",
   "targetRegions": [
     {
       "applicationEnd": "",
